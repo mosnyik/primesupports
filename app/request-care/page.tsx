@@ -140,7 +140,8 @@ export default function RequestCare() {
               Request Care
             </h1>
             <p className="subtitle-text text-xl">
-              Tell us about your healthcare needs. Our team will respond within 24 hours to discuss options and schedule your care.
+              Tell us about your healthcare needs. Our team will respond within
+              24 hours to discuss options and schedule your care.
             </p>
           </div>
         </div>
@@ -156,7 +157,9 @@ export default function RequestCare() {
                 Request Received!
               </h2>
               <p className="text-green-800 font-body mb-6">
-                Thank you for contacting Prime Supports. Our care team will reach out within 24 hours to discuss your needs and answer any questions.
+                Thank you for contacting Prime Supports. Our care team will
+                reach out within 24 hours to discuss your needs and answer any
+                questions.
               </p>
               <Link
                 href="/"
@@ -168,7 +171,7 @@ export default function RequestCare() {
           ) : (
             <form onSubmit={handleSubmit} className="space-y-8">
               {/* Contact Information */}
-              <div className="rounded-2xl border border-secondary/10 bg-white p-8">
+              <div className="rounded-2xl border border-secondary/10  bg-secondary/15 p-8">
                 <h2 className="font-serif text-2xl font-bold text-primary mb-6">
                   Your Information
                 </h2>
@@ -209,13 +212,13 @@ export default function RequestCare() {
                     required
                     value={formData.state}
                     onChange={handleChange}
-                    options={states.map(s => ({ value: s, label: s }))}
+                    options={states.map((s) => ({ value: s, label: s }))}
                   />
                 </div>
               </div>
 
               {/* Care Details */}
-              <div className="rounded-2xl border border-secondary/10 bg-white p-8">
+              <div className="rounded-2xl border border-secondary/10  bg-secondary/15 p-8">
                 <h2 className="font-serif text-2xl font-bold text-primary mb-6">
                   Care Details
                 </h2>
@@ -263,7 +266,7 @@ export default function RequestCare() {
               </div>
 
               {/* Additional Information */}
-              <div className="rounded-2xl border border-secondary/10 bg-white p-8">
+              <div className="rounded-2xl border border-secondary/10  bg-secondary/15 p-8">
                 <h2 className="font-serif text-2xl font-bold text-primary mb-6">
                   Additional Information
                 </h2>
@@ -289,14 +292,15 @@ export default function RequestCare() {
               {/* Submit Button */}
               <div className="flex flex-col sm:flex-row gap-4 justify-between items-center">
                 <p className="text-sm text-foreground/60 font-body">
-                  Fields marked with <span className="text-secondary">*</span> are required.
+                  Fields marked with <span className="text-secondary">*</span>{" "}
+                  are required.
                 </p>
                 <button
                   type="submit"
                   disabled={loading}
                   className="w-full sm:w-auto px-8 py-3 bg-secondary text-white rounded-lg hover:bg-primary transition-all duration-300 font-body font-medium shadow-lg hover:shadow-xl disabled:opacity-50 disabled:cursor-not-allowed"
                 >
-                  {loading ? 'Submitting...' : 'Submit Request'}
+                  {loading ? "Submitting..." : "Submit Request"}
                 </button>
               </div>
             </form>
@@ -307,25 +311,37 @@ export default function RequestCare() {
             <div className="grid md:grid-cols-3 gap-8">
               <div>
                 <div className="text-3xl mb-3">📞</div>
-                <h4 className="font-serif font-semibold text-primary mb-2">Call Us</h4>
+                <h4 className="font-serif font-semibold text-primary mb-2">
+                  Call Us
+                </h4>
                 <p className="text-foreground/70 font-body text-sm">
-                  <a href="tel:1-800-PRIME-01" className="hover:text-secondary transition-colors">
+                  <a
+                    href="tel:1-800-PRIME-01"
+                    className="hover:text-secondary transition-colors"
+                  >
                     1-800-PRIME-01
                   </a>
                 </p>
               </div>
               <div>
                 <div className="text-3xl mb-3">📧</div>
-                <h4 className="font-serif font-semibold text-primary mb-2">Email Us</h4>
+                <h4 className="font-serif font-semibold text-primary mb-2">
+                  Email Us
+                </h4>
                 <p className="text-foreground/70 font-body text-sm">
-                  <a href="mailto:info@primesupports.com" className="hover:text-secondary transition-colors">
-                    info@primesupports.com
+                  <a
+                    href="mailto:contact@primesupportsusa.com"
+                    className="hover:text-secondary transition-colors"
+                  >
+                    contact@primesupportsusa.com
                   </a>
                 </p>
               </div>
               <div>
                 <div className="text-3xl mb-3">🕐</div>
-                <h4 className="font-serif font-semibold text-primary mb-2">Available 24/7</h4>
+                <h4 className="font-serif font-semibold text-primary mb-2">
+                  Available 24/7
+                </h4>
                 <p className="text-foreground/70 font-body text-sm">
                   Always ready to help
                 </p>
@@ -337,5 +353,5 @@ export default function RequestCare() {
 
       <Footer />
     </div>
-  )
+  );
 }
