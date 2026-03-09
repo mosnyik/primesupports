@@ -248,7 +248,7 @@ export default function Testimonials() {
           </p>
 
           <Link
-            href="mailto:stories@primesupports.com"
+            href="mailto:contact@primesupportsusa.com"
             className="inline-block px-8 py-3 bg-secondary text-white rounded-lg hover:bg-primary transition-all duration-300 font-body font-medium shadow-lg hover:shadow-xl"
           >
             Share Your Testimonial

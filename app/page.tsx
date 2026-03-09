@@ -243,7 +243,7 @@ export default function Home() {
 
           <div className="mt-12 pt-8 border-t border-secondary/10">
             <p className="text-sm text-foreground/60 font-body">
-              📞 917-455-5732 | 516-707-0503 • Serving Somerset, Union, Essex & Middlesex Counties
+              📞 516-707-0503 • Serving Somerset, Union, Essex & Middlesex Counties
             </p>
           </div>
         </div>

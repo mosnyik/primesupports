@@ -316,10 +316,10 @@ export default function RequestCare() {
                 </h4>
                 <p className="text-foreground/70 font-body text-sm">
                   <a
-                    href="tel:1-800-PRIME-01"
+                    href="tel:5167070503"
                     className="hover:text-secondary transition-colors"
                   >
-                    1-800-PRIME-01
+                    516-707-0503
                   </a>
                 </p>
               </div>
