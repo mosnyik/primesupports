@@ -64,7 +64,9 @@ export default function About() {
               About Prime Supports & Care
             </h1>
             <p className="subtitle-text text-xl">
-              Founded on the belief that every individual deserves the chance to grow, connect, and thrive. We provide joyful, empowering, and meaningful support services.
+              Founded on the belief that every individual deserves the chance to
+              grow, connect, and thrive. We provide joyful, empowering, and
+              meaningful support services.
             </p>
           </div>
         </div>
@@ -79,13 +81,21 @@ export default function About() {
                 Our Story
               </h2>
               <p className="subtitle-text text-lg leading-relaxed mb-4">
-                Prime Supports & Care LLC is built on the belief that every individual deserves the chance to grow, connect, and thrive. We support individuals with developmental disabilities through joyful, empowering, and meaningful services.
+                Prime Supports & Care LLC is built on the belief that every
+                individual deserves the chance to grow, connect, and thrive. We
+                support individuals with developmental disabilities through
+                joyful, empowering, and meaningful services.
               </p>
               <p className="text-foreground/70 font-body text-lg leading-relaxed mb-4">
-                <strong className="text-primary">Our Promise: Respect. Reliability. Real support.</strong>
+                <strong className="text-primary">
+                  Our Promise: Respect. Reliability. Real support.
+                </strong>
               </p>
               <p className="text-foreground/70 font-body text-lg leading-relaxed">
-                We respond quickly, treat everyone with dignity, communicate clearly, support Service Coordinators with accurate documentation, and bring positivity and professionalism to everything we do.
+                We respond quickly, treat everyone with dignity, communicate
+                clearly, support Service Coordinators with accurate
+                documentation, and bring positivity and professionalism to
+                everything we do.
               </p>
             </div>
 
@@ -125,7 +135,11 @@ export default function About() {
                 <strong>Respect. Reliability. Real Support.</strong>
               </p>
               <p className="text-foreground/70 font-body text-lg leading-relaxed">
-                We commit to treating every individual with dignity. We're reliable—you can depend on us when you need us. And we provide real, meaningful support that makes a tangible difference in the lives of the individuals and families we serve. This is more than a business; it's our mission.
+                We commit to treating every individual with dignity. We're
+                reliable—you can depend on us when you need us. And we provide
+                real, meaningful support that makes a tangible difference in the
+                lives of the individuals and families we serve. This is more
+                than a business; it's our mission.
               </p>
             </div>
           </div>
@@ -140,13 +154,17 @@ export default function About() {
               Our Core Values
             </h2>
             <p className="subtitle-text text-lg">
-              These principles guide every decision we make and every service we provide.
+              These principles guide every decision we make and every service we
+              provide.
             </p>
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {values.map((value, idx) => (
-              <div key={idx} className="rounded-2xl border border-secondary/10 bg-white p-8 hover:shadow-lg transition-all duration-300">
+              <div
+                key={idx}
+                className="rounded-2xl border border-secondary/10 bg-secondary/15 p-8 hover:shadow-lg transition-all duration-300"
+              >
                 <h3 className="font-serif text-2xl font-semibold text-primary mb-3">
                   {value.title}
                 </h3>
@@ -167,7 +185,8 @@ export default function About() {
               Our Journey
             </h2>
             <p className="subtitle-text text-lg">
-              A timeline of milestones that shaped Prime Supports into the trusted leader it is today.
+              A timeline of milestones that shaped Prime Supports into the
+              trusted leader it is today.
             </p>
           </div>
 
@@ -177,7 +196,9 @@ export default function About() {
                 <div key={idx} className="flex gap-6 items-start">
                   <div className="shrink-0">
                     <div className="flex items-center justify-center w-16 h-16 rounded-full bg-secondary/10 border-2 border-secondary">
-                      <span className="font-serif font-bold text-secondary text-sm">{milestone.year}</span>
+                      <span className="font-serif font-bold text-secondary text-sm">
+                        {milestone.year}
+                      </span>
                     </div>
                   </div>
                   <div className="grow pt-2">
@@ -199,7 +220,8 @@ export default function About() {
             Join the Prime Supports Family
           </h2>
           <p className="subtitle-text text-lg mb-8 max-w-2xl mx-auto">
-            Experience the difference that compassionate, premium healthcare support can make for your family.
+            Experience the difference that compassionate, premium healthcare
+            support can make for your family.
           </p>
 
           <Link
@@ -213,5 +235,5 @@ export default function About() {
 
       <Footer />
     </div>
-  )
+  );
 }

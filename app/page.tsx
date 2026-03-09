@@ -123,9 +123,9 @@ export default function Home() {
               </Link>
             </div>
 
-            <div className="text-center pt-4 text-foreground/70">
+            <div className="text-center pt-4 pb-4 text-foreground/70">
               <p className="font-body text-sm mb-4">Or reach us directly:</p>
-              <CallButton variant="inline" showLabel={false} />
+              <CallButton  variant="inline" showLabel={false} />
             </div>
 
             <div className="grid sm:grid-cols-3 gap-8 pt-8 border-t border-secondary/10">

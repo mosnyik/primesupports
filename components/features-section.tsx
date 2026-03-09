@@ -50,7 +50,8 @@ export function FeaturesSection() {
             Why Choose Prime Supports
           </h2>
           <p className="subtitle-text text-lg">
-            We combine professional excellence with genuine compassion to deliver healthcare support that makes a real difference.
+            We combine professional excellence with genuine compassion to
+            deliver healthcare support that makes a real difference.
           </p>
         </div>
 
@@ -58,7 +59,7 @@ export function FeaturesSection() {
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {features.map((feature, idx) => (
             <div key={idx} className="group relative">
-              <div className="rounded-xl border border-secondary/10 bg-white p-8 transition-all duration-300 hover:border-secondary/30 hover:shadow-lg">
+              <div className="rounded-xl border border-secondary/10 bg-secondary/15 p-8 transition-all duration-300 hover:border-secondary/30 hover:shadow-lg">
                 {/* Icon */}
                 <div className="inline-flex p-3 rounded-lg bg-secondary/10 text-secondary mb-6 group-hover:bg-secondary/20 transition-colors">
                   {feature.icon}
@@ -80,5 +81,5 @@ export function FeaturesSection() {
         </div>
       </div>
     </section>
-  )
+  );
 }

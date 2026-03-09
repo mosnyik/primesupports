@@ -83,7 +83,9 @@ export default function Careers() {
               Join Our Team
             </h1>
             <p className="subtitle-text text-xl">
-              Make a difference in healthcare. Prime Supports is hiring compassionate healthcare professionals across all 50 states. Help us deliver premium care to families who need it most.
+              Make a difference in healthcare. Prime Supports is hiring
+              compassionate healthcare professionals across all 50 states. Help
+              us deliver premium care to families who need it most.
             </p>
           </div>
         </div>
@@ -97,13 +99,17 @@ export default function Careers() {
               Why Join Prime Supports?
             </h2>
             <p className="subtitle-text text-lg">
-              Be part of a mission to deliver exceptional healthcare while building your career.
+              Be part of a mission to deliver exceptional healthcare while
+              building your career.
             </p>
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
             {benefits.map((benefit, idx) => (
-              <div key={idx} className="rounded-2xl border border-secondary/10 bg-white p-8 hover:shadow-lg transition-all duration-300">
+              <div
+                key={idx}
+                className="rounded-2xl border border-secondary/10 bg-secondary/15  p-8 hover:shadow-lg transition-all duration-300"
+              >
                 <h3 className="font-serif text-xl font-semibold text-primary mb-3">
                   {benefit.title}
                 </h3>
@@ -120,13 +126,19 @@ export default function Careers() {
                 Our Culture
               </h3>
               <p className="text-foreground/70 font-body text-lg leading-relaxed mb-4">
-                At Prime Supports, we believe that great healthcare starts with great people. Our team members are compassionate, dedicated professionals who genuinely care about the clients they serve.
+                At Prime Supports, we believe that great healthcare starts with
+                great people. Our team members are compassionate, dedicated
+                professionals who genuinely care about the clients they serve.
               </p>
               <p className="text-foreground/70 font-body text-lg leading-relaxed mb-4">
-                We foster a supportive environment where healthcare professionals can grow their skills, advance their careers, and make a real difference in people's lives. Every team member is valued and their contributions are recognized.
+                We foster a supportive environment where healthcare
+                professionals can grow their skills, advance their careers, and
+                make a real difference in people's lives. Every team member is
+                valued and their contributions are recognized.
               </p>
               <p className="text-foreground/70 font-body text-lg leading-relaxed">
-                Join us in our mission to deliver premium healthcare support across America.
+                Join us in our mission to deliver premium healthcare support
+                across America.
               </p>
             </div>
 
@@ -156,13 +168,17 @@ export default function Careers() {
               Open Positions
             </h2>
             <p className="subtitle-text text-lg">
-              We're actively hiring across all departments and regions. Apply today to join our team.
+              We're actively hiring across all departments and regions. Apply
+              today to join our team.
             </p>
           </div>
 
           <div className="space-y-6">
             {positions.map((position, idx) => (
-              <div key={idx} className="rounded-2xl border border-secondary/10 bg-white p-8 hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
+              <div
+                key={idx}
+                className="rounded-2xl border border-secondary/10 bg-secondary/15  p-8 hover:shadow-lg transition-all duration-300 hover:-translate-y-1"
+              >
                 <div className="grid sm:grid-cols-3 gap-4 mb-4">
                   <div>
                     <h3 className="font-serif text-xl font-semibold text-primary">
@@ -180,10 +196,15 @@ export default function Careers() {
                 </p>
 
                 <div className="mb-4">
-                  <p className="text-sm font-semibold text-primary mb-2">Requirements:</p>
+                  <p className="text-sm font-semibold text-primary mb-2">
+                    Requirements:
+                  </p>
                   <div className="flex flex-wrap gap-2">
                     {position.requirements.map((req, ridx) => (
-                      <span key={ridx} className="inline-block px-3 py-1 bg-secondary/10 text-secondary text-xs font-medium rounded-full">
+                      <span
+                        key={ridx}
+                        className="inline-block px-3 py-1 bg-secondary/10 text-secondary text-xs font-medium rounded-full"
+                      >
                         {req}
                       </span>
                     ))}
@@ -202,7 +223,8 @@ export default function Careers() {
 
           <div className="text-center mt-12 pt-12 border-t border-secondary/10">
             <p className="text-foreground/60 font-body mb-4">
-              Don't see a position that fits? We're always interested in qualified healthcare professionals.
+              Don't see a position that fits? We're always interested in
+              qualified healthcare professionals.
             </p>
             <Link
               href="mailto:careers@primesupports.com"
@@ -228,13 +250,29 @@ export default function Careers() {
 
           <div className="grid md:grid-cols-4 gap-6 max-w-4xl mx-auto">
             {[
-              { step: '1', title: 'Application', desc: 'Submit your resume and application' },
-              { step: '2', title: 'Review', desc: 'We\'ll review your qualifications' },
-              { step: '3', title: 'Interview', desc: 'Phone or video interview with team' },
-              { step: '4', title: 'Onboard', desc: 'Join our Prime Supports family' },
+              {
+                step: "1",
+                title: "Application",
+                desc: "Submit your resume and application",
+              },
+              {
+                step: "2",
+                title: "Review",
+                desc: "We'll review your qualifications",
+              },
+              {
+                step: "3",
+                title: "Interview",
+                desc: "Phone or video interview with team",
+              },
+              {
+                step: "4",
+                title: "Onboard",
+                desc: "Join our Prime Supports family",
+              },
             ].map((item, idx) => (
               <div key={idx} className="relative">
-                <div className="rounded-2xl border-2 border-secondary bg-white p-6 text-center">
+                <div className="rounded-2xl border-2 border-secondary bg-secondary/15  p-6 text-center">
                   <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-secondary text-white font-serif font-bold mb-4">
                     {item.step}
                   </div>
@@ -262,7 +300,8 @@ export default function Careers() {
             Ready to Make a Difference?
           </h2>
           <p className="subtitle-text text-lg mb-8 max-w-2xl mx-auto">
-            Apply today and become part of the team delivering premium healthcare support across America.
+            Apply today and become part of the team delivering premium
+            healthcare support across America.
           </p>
 
           <Link
@@ -276,5 +315,5 @@ export default function Careers() {
 
       <Footer />
     </div>
-  )
+  );
 }

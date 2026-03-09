@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: { params: { id: string } }): 
     openGraph: {
       title: `${service.title} | Prime Supports`,
       description: service.fullDescription,
-      url: `https://primesupports.com/services/${service.id}`,
+      url: `https://primesupportsusa.com/services/${service.id}`,
       type: 'website',
     },
   }
@@ -127,7 +127,7 @@ export default async function ServiceDetail({ params }: { params: { id: string }
 
           <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto mb-12">
             {service.benefits.map((benefit, idx) => (
-              <div key={idx} className="flex items-start gap-4 p-6 rounded-xl border border-secondary/10 bg-white hover:shadow-md transition-all duration-300">
+              <div key={idx} className="flex items-start gap-4 p-6 rounded-xl border border-secondary/10 bg-secondary/15 hover:shadow-md transition-all duration-300">
                 <div className="shrink-0 mt-1">
                   <div className="w-8 h-8 rounded-full bg-secondary/10 flex items-center justify-center shrink-0">
                     <span className="text-secondary font-bold text-sm">✓</span>
@@ -258,7 +258,7 @@ export default async function ServiceDetail({ params }: { params: { id: string }
               {prevService && (
                 <Link
                   href={`/services/${prevService.id}`}
-                  className="group p-8 rounded-2xl border border-secondary/10 hover:border-secondary/30 hover:shadow-lg transition-all duration-300 bg-white"
+                  className="group p-8 rounded-2xl border border-secondary/10 hover:border-secondary/30 hover:shadow-lg transition-all duration-300 bg-secondary/15"
                 >
                   <span className="text-secondary font-body text-sm">← Previous Service</span>
                   <h3 className="font-serif text-2xl font-bold text-primary group-hover:text-secondary transition-colors mt-2">
@@ -269,7 +269,7 @@ export default async function ServiceDetail({ params }: { params: { id: string }
               {nextService && (
                 <Link
                   href={`/services/${nextService.id}`}
-                  className="group p-8 rounded-2xl border border-secondary/10 hover:border-secondary/30 hover:shadow-lg transition-all duration-300 bg-white md:ml-auto"
+                  className="group p-8 rounded-2xl border border-secondary/10 hover:border-secondary/30 hover:shadow-lg transition-all duration-300 bg-secondary/15 md:ml-auto"
                 >
                   <span className="text-secondary font-body text-sm">Next Service →</span>
                   <h3 className="font-serif text-2xl font-bold text-primary group-hover:text-secondary transition-colors mt-2">

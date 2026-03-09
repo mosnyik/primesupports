@@ -1,40 +1,44 @@
-'use client'
+"use client";
 
-import Link from 'next/link'
-import Image from 'next/image'
-import { useState } from 'react'
-import { usePathname } from 'next/navigation'
-import { Menu, X, ChevronDown } from 'lucide-react'
-import { CallButton } from './call-button'
-import { servicesData } from '@/lib/services-data'
+import Link from "next/link";
+import Image from "next/image";
+import { useState } from "react";
+import { usePathname } from "next/navigation";
+import { Menu, X, ChevronDown } from "lucide-react";
+import { CallButton } from "./call-button";
+import { servicesData } from "@/lib/services-data";
+import { ThemeToggle } from "./theme-toggle";
 
 export function Header() {
-  const [isOpen, setIsOpen] = useState(false)
-  const [isServicesOpen, setIsServicesOpen] = useState(false)
-  const pathname = usePathname()
+  const [isOpen, setIsOpen] = useState(false);
+  const [isServicesOpen, setIsServicesOpen] = useState(false);
+  const pathname = usePathname();
 
   const navItems = [
-    { href: '/', label: 'Home' },
-    { href: '/about', label: 'About' },
-    { href: '/services', label: 'Services', dropdown: true },
-    { href: '/testimonials', label: 'Testimonials' },
-    { href: '/careers', label: 'Careers' },
-    { href: '/contact', label: 'Contact' },
-  ]
+    { href: "/", label: "Home" },
+    { href: "/about", label: "About" },
+    { href: "/services", label: "Services", dropdown: true },
+    { href: "/testimonials", label: "Testimonials" },
+    { href: "/careers", label: "Careers" },
+    { href: "/contact", label: "Contact" },
+  ];
 
   const isActive = (href: string) => {
-    if (href === '/') {
-      return pathname === '/'
+    if (href === "/") {
+      return pathname === "/";
     }
-    return pathname.startsWith(href)
-  }
+    return pathname.startsWith(href);
+  };
 
   return (
-    <header className="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-secondary/10 premium-shadow">
+    <header className="sticky top-0 z-50 bg-secondary/15 backdrop-blur-md border-b border-secondary/10 premium-shadow">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
           {/* Logo */}
-          <Link href="/" className="flex items-center gap-3 hover:opacity-80 transition-opacity">
+          <Link
+            href="/"
+            className="flex items-center gap-3 hover:opacity-80 transition-opacity"
+          >
             <Image
               src="/logo.png"
               alt="Prime Supports"
@@ -43,50 +47,56 @@ export function Header() {
               className="h-12 w-auto"
             />
             <div className="hidden sm:block">
-              <div className="font-serif text-xl font-semibold text-primary">Prime</div>
-              <div className="text-xs text-secondary/70 -mt-1 font-light">Supports</div>
+              <div className="font-serif text-xl font-semibold text-primary">
+                Prime
+              </div>
+              <div className="text-xs text-secondary/70 -mt-1 font-light">
+                Supports
+              </div>
             </div>
           </Link>
 
           {/* Desktop Navigation */}
           <nav className="hidden md:flex items-center gap-8">
-            {navItems.map((item) => 
+            {navItems.map((item) =>
               item.dropdown ? (
                 <div key={item.href} className="relative group">
                   <Link
                     href={item.href}
                     className={`font-body text-sm transition-colors duration-200 relative pb-1 flex items-center gap-1 ${
                       isActive(item.href)
-                        ? 'text-secondary font-semibold'
-                        : 'text-foreground/70 hover:text-primary'
+                        ? "text-secondary font-semibold"
+                        : "text-foreground/70 hover:text-primary"
                     } ${
                       isActive(item.href)
-                        ? 'after:absolute after:bottom-0 after:left-0 after:right-0 after:h-0.5 after:bg-secondary'
-                        : ''
+                        ? "after:absolute after:bottom-0 after:left-0 after:right-0 after:h-0.5 after:bg-secondary"
+                        : ""
                     }`}
                   >
                     {item.label}
                     <ChevronDown className="w-4 h-4" />
                   </Link>
-                  
+
                   {/* Services Dropdown */}
-                  <div className="absolute left-0 mt-0 w-56 bg-white rounded-xl shadow-xl border border-secondary/10 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 py-2 z-50">
-                    <Link 
-                      href="/services" 
+                  <div className="absolute left-0 mt-0 w-56 bg-secondary/10 rounded-xl shadow-xl border border-secondary/10 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 py-2 z-50">
+                    <Link
+                      href="/services"
                       className="block px-4 py-2 text-sm font-body text-foreground/70 hover:text-secondary hover:bg-secondary/5 transition-colors"
                     >
                       All Services
                     </Link>
                     <div className="border-t border-secondary/10 my-2"></div>
-                    {servicesData.map((service) => (
-                      <Link
-                        key={service.id}
-                        href={`/services/${service.id}`}
-                        className="block px-4 py-2 text-sm font-body text-foreground/70 hover:text-secondary hover:bg-secondary/5 transition-colors"
-                      >
-                        {service.title}
-                      </Link>
-                    ))}
+                    <div className="max-h-60 overflow-y-auto">
+                      {servicesData.map((service) => (
+                        <Link
+                          key={service.id}
+                          href={`/services/${service.id}`}
+                          className="block px-4 py-2 text-sm font-body text-foreground/70 hover:text-secondary hover:bg-secondary/5 transition-colors"
+                        >
+                          {service.title}
+                        </Link>
+                      ))}
+                    </div>
                   </div>
                 </div>
               ) : (
@@ -95,19 +105,21 @@ export function Header() {
                   href={item.href}
                   className={`font-body text-sm transition-colors duration-200 relative pb-1 ${
                     isActive(item.href)
-                      ? 'text-secondary font-semibold'
-                      : 'text-foreground/70 hover:text-primary'
+                      ? "text-secondary font-semibold"
+                      : "text-foreground/70 hover:text-primary"
                   } ${
                     isActive(item.href)
-                      ? 'after:absolute after:bottom-0 after:left-0 after:right-0 after:h-0.5 after:bg-secondary'
-                      : ''
+                      ? "after:absolute after:bottom-0 after:left-0 after:right-0 after:h-0.5 after:bg-secondary"
+                      : ""
                   }`}
                 >
                   {item.label}
                 </Link>
-              )
+              ),
             )}
-            <div className="pl-4 border-l border-secondary/20">
+
+            <div className="pl-4 border-l border-secondary/20 flex items-center gap-2">
+              <ThemeToggle />
               <CallButton variant="header" />
             </div>
             <Link
@@ -130,31 +142,33 @@ export function Header() {
         {/* Mobile Navigation */}
         {isOpen && (
           <nav className="md:hidden pb-4 space-y-3 border-t border-secondary/10 pt-4">
-            {navItems.map((item) => 
+            {navItems.map((item) =>
               item.dropdown ? (
                 <div key={item.href} className="space-y-2">
                   <Link
                     href={item.href}
                     className={`block font-body py-2 transition-colors pl-2 border-l-2 ${
                       isActive(item.href)
-                        ? 'text-secondary font-semibold border-l-secondary'
-                        : 'text-foreground/70 hover:text-primary border-l-transparent'
+                        ? "text-secondary font-semibold border-l-secondary"
+                        : "text-foreground/70 hover:text-primary border-l-transparent"
                     }`}
                     onClick={() => setIsOpen(false)}
                   >
                     {item.label}
                   </Link>
                   <div className="pl-6 space-y-2 text-sm">
-                    {servicesData.map((service) => (
-                      <Link
-                        key={service.id}
-                        href={`/services/${service.id}`}
-                        className="block py-1 text-foreground/70 hover:text-secondary transition-colors"
-                        onClick={() => setIsOpen(false)}
-                      >
-                        {service.title}
-                      </Link>
-                    ))}
+                    <div className="max-h-60 overflow-y-auto">
+                      {servicesData.map((service) => (
+                        <Link
+                          key={service.id}
+                          href={`/services/${service.id}`}
+                          className="block py-1 text-foreground/70 hover:text-secondary transition-colors"
+                          onClick={() => setIsOpen(false)}
+                        >
+                          {service.title}
+                        </Link>
+                      ))}
+                    </div>
                   </div>
                 </div>
               ) : (
@@ -163,14 +177,14 @@ export function Header() {
                   href={item.href}
                   className={`block font-body py-2 transition-colors pl-2 border-l-2 ${
                     isActive(item.href)
-                      ? 'text-secondary font-semibold border-l-secondary'
-                      : 'text-foreground/70 hover:text-primary border-l-transparent'
+                      ? "text-secondary font-semibold border-l-secondary"
+                      : "text-foreground/70 hover:text-primary border-l-transparent"
                   }`}
                   onClick={() => setIsOpen(false)}
                 >
                   {item.label}
                 </Link>
-              )
+              ),
             )}
             <Link
               href="/request-care"
@@ -183,5 +197,5 @@ export function Header() {
         )}
       </div>
     </header>
-  )
+  );
 }

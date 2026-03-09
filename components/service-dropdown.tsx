@@ -22,7 +22,7 @@ export function ServiceDropdown({ services, currentServiceId }: ServiceDropdownP
     <div className="relative inline-block w-full md:w-auto">
       <button
         onClick={() => setIsOpen(!isOpen)}
-        className="w-full md:w-64 px-4 py-3 bg-white border border-secondary/20 rounded-lg font-body text-sm flex items-center justify-between hover:border-secondary transition-colors"
+        className="w-full md:w-64 px-4 py-3 bg-secondary/15 border border-secondary/20 rounded-lg font-body text-sm flex items-center justify-between hover:border-secondary transition-colors"
       >
         <span className={currentService ? 'text-foreground' : 'text-foreground/50'}>
           {currentService ? currentService.title : 'Select a service...'}
@@ -33,7 +33,7 @@ export function ServiceDropdown({ services, currentServiceId }: ServiceDropdownP
       </button>
 
       {isOpen && (
-        <div className="absolute top-full left-0 right-0 mt-2 bg-white border border-secondary/20 rounded-lg shadow-lg z-50">
+        <div className="absolute top-full left-0 right-0 mt-2 bg-secondary border border-secondary/20 rounded-lg shadow-lg z-50">
           <ul className="max-h-96 overflow-y-auto">
             {services.map((service, idx) => (
               <li key={service.id}>

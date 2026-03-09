@@ -33,7 +33,9 @@ export default function Services() {
               Our Services
             </h1>
             <p className="subtitle-text text-xl">
-              We offer 11 comprehensive support services designed to help individuals with developmental disabilities achieve independence, build community connections, and reach their goals.
+              We offer 11 comprehensive support services designed to help
+              individuals with developmental disabilities achieve independence,
+              build community connections, and reach their goals.
             </p>
           </div>
         </div>
@@ -51,7 +53,7 @@ export default function Services() {
                 description={service.description}
                 benefits={service.benefits.slice(0, 3)}
                 href={`/services/${service.id}`}
-                featured={service.id === 'community-based-supports'}
+                featured={service.id === "community-based-supports"}
               />
             ))}
           </div>
@@ -70,8 +72,8 @@ export default function Services() {
             </p>
           </div>
 
-          <ServiceDropdown 
-            services={servicesData.map(s => ({ id: s.id, title: s.title }))}
+          <ServiceDropdown
+            services={servicesData.map((s) => ({ id: s.id, title: s.title }))}
           />
         </div>
       </section>
@@ -89,41 +91,45 @@ export default function Services() {
           </div>
 
           <div className="grid md:grid-cols-2 gap-8">
-            <div className="rounded-2xl border border-secondary/10 bg-white p-8 hover:shadow-lg transition-all duration-300">
+            <div className="rounded-2xl border border-secondary/10 bg-secondary/15  p-8 hover:shadow-lg transition-all duration-300">
               <h3 className="font-serif text-xl font-semibold text-primary mb-3">
                 Quick Response
               </h3>
               <p className="text-foreground/70 font-body">
-                We respond quickly to requests and prioritize your needs. Our team is accessible and ready to help.
+                We respond quickly to requests and prioritize your needs. Our
+                team is accessible and ready to help.
               </p>
             </div>
 
-            <div className="rounded-2xl border border-secondary/10 bg-white p-8 hover:shadow-lg transition-all duration-300">
+            <div className="rounded-2xl border border-secondary/10 bg-secondary/15  p-8 hover:shadow-lg transition-all duration-300">
               <h3 className="font-serif text-xl font-semibold text-primary mb-3">
                 Dignity & Respect
               </h3>
               <p className="text-foreground/70 font-body">
-                We treat every individual with dignity and respect. Your loved one's well-being is our priority.
+                We treat every individual with dignity and respect. Your loved
+                one's well-being is our priority.
               </p>
             </div>
 
-            <div className="rounded-2xl border border-secondary/10 bg-white p-8 hover:shadow-lg transition-all duration-300">
+            <div className="rounded-2xl border border-secondary/10 bg-secondary/15  p-8 hover:shadow-lg transition-all duration-300">
               <div className="text-4xl mb-4">🕐</div>
               <h3 className="font-serif text-xl font-semibold text-primary mb-3">
                 24/7 Availability
               </h3>
               <p className="text-foreground/70 font-body">
-                Round-the-clock support means help is always available when you need it.
+                Round-the-clock support means help is always available when you
+                need it.
               </p>
             </div>
 
-            <div className="rounded-2xl border border-secondary/10 bg-white p-8 hover:shadow-lg transition-all duration-300">
+            <div className="rounded-2xl border border-secondary/10 bg-secondary/15  p-8 hover:shadow-lg transition-all duration-300">
               <div className="text-4xl mb-4">💎</div>
               <h3 className="font-serif text-xl font-semibold text-primary mb-3">
                 Premium Quality
               </h3>
               <p className="text-foreground/70 font-body">
-                We never compromise on quality. Excellence is our standard in every interaction.
+                We never compromise on quality. Excellence is our standard in
+                every interaction.
               </p>
             </div>
           </div>
@@ -137,7 +143,8 @@ export default function Services() {
             Ready to Get Started?
           </h2>
           <p className="subtitle-text text-lg mb-8 max-w-2xl mx-auto">
-            Let's discuss which services are right for your family. Contact us today for a free consultation.
+            Let's discuss which services are right for your family. Contact us
+            today for a free consultation.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -159,5 +166,5 @@ export default function Services() {
 
       <Footer />
     </div>
-  )
+  );
 }
