@@ -10,13 +10,14 @@ interface CallButtonProps {
   showLabel?: boolean
 }
 
-const DEFAULT_PRIMARY = '917-455-5732'
-const DEFAULT_SECONDARY = '516-707-0503'
+const DEFAULT_PRIMARY = "516-707-0503";
+  
+// const DEFAULT_SECONDARY = "917-455-5732";
 
 export function CallButton({
   variant = 'floating',
   primaryPhone = DEFAULT_PRIMARY,
-  secondaryPhone = DEFAULT_SECONDARY,
+  // secondaryPhone = DEFAULT_SECONDARY,
   showLabel = true,
 }: CallButtonProps) {
   const [showOptions, setShowOptions] = useState(false)
@@ -26,13 +27,13 @@ export function CallButton({
       <div className="fixed bottom-6 right-6 z-40">
         <div className={`transition-all duration-300 ${showOptions ? 'opacity-100 scale-100' : 'opacity-0 scale-75 pointer-events-none'}`}>
           <div className="flex flex-col gap-3 mb-4">
-            <a
+            {/* <a
               href={`tel:${secondaryPhone}`}
               className="flex items-center gap-2 bg-white border-2 border-secondary rounded-full px-4 py-3 premium-shadow hover:shadow-lg transition-all duration-300 text-foreground font-body text-sm font-semibold"
             >
               <Phone className="w-4 h-4 text-secondary" />
               {secondaryPhone}
-            </a>
+            </a> */}
             <a
               href={`tel:${primaryPhone}`}
               className="flex items-center gap-2 bg-secondary text-white rounded-full px-4 py-3 premium-shadow hover:shadow-lg transition-all duration-300 font-body text-sm font-semibold"
@@ -81,7 +82,7 @@ export function CallButton({
           <Phone className="w-5 h-5" />
           {showLabel && 'Call Now'}
         </a>
-        {secondaryPhone && (
+        {/* {secondaryPhone && (
           <a
             href={`tel:${secondaryPhone}`}
             className="flex items-center justify-center gap-2 px-6 py-3 bg-secondary/10 text-secondary rounded-lg font-semibold font-body hover:bg-secondary/20 transition-colors duration-200"
@@ -89,7 +90,7 @@ export function CallButton({
             <Phone className="w-5 h-5" />
             {showLabel && 'Alternative'}
           </a>
-        )}
+        )} */}
       </div>
     )
   }

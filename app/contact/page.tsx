@@ -128,12 +128,12 @@ export default function Contact() {
                 Reach out anytime
               </p>
               <div className="space-y-2">
-                <a
+                {/* <a
                   href="tel:917-455-5732"
                   className="text-secondary font-semibold hover:text-primary transition-colors block"
                 >
                   917-455-5732
-                </a>
+                </a> */}
                 <a
                   href="tel:516-707-0503"
                   className="text-secondary font-semibold hover:text-primary transition-colors block"
@@ -392,7 +392,7 @@ export default function Contact() {
             ].map((faq, idx) => (
               <div
                 key={idx}
-                className="rounded-xl border border-secondary/10 bg-white p-6 hover:shadow-md transition-all duration-300"
+                className="rounded-xl border border-secondary/10 bg-secondary/15 p-6 hover:shadow-md transition-all duration-300"
               >
                 <h4 className="font-serif text-lg font-semibold text-primary mb-3">
                   {faq.q}

@@ -53,11 +53,11 @@ export function Footer() {
           <div>
             <h4 className="font-serif text-sm font-semibold text-primary mb-4">Contact Us</h4>
             <ul className="space-y-3 text-sm font-body">
-              <li className="text-foreground/70">
+              {/* <li className="text-foreground/70">
                 <a href="tel:917-455-5732" className="hover:text-secondary transition-colors font-semibold">
                   917-455-5732
                 </a>
-              </li>
+              </li> */}
               <li className="text-foreground/70">
                 <a href="tel:516-707-0503" className="hover:text-secondary transition-colors font-semibold">
                   516-707-0503
