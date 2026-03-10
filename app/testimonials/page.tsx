@@ -64,12 +64,6 @@ const testimonials = [
   },
 ]
 
-// const stats = [
-//   { number: '500+', label: 'Families Served' },
-//   { number: '98%', label: 'Client Satisfaction' },
-//   { number: '21', label: 'Counties Covered Statewide' },
-//   { number: '5★', label: 'Average Rating' },
-// ]
 const stats = [
   { number: "98%", label: "Client Satisfaction" },
   { number: "11", label: "Core Services" },

@@ -95,7 +95,7 @@ export default function RootLayout({
         <OrganizationSchema />
       </head>
       <body className="font-sans antialiased">
-        <ThemeProvider attribute="class" defaultTheme="light" enableSystem>
+        <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
           {children}
           <CallButton variant="floating" />
         </ThemeProvider>
