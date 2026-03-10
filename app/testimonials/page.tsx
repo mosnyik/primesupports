@@ -19,57 +19,63 @@ export const metadata: Metadata = {
 const testimonials = [
   {
     quote: 'Prime Supports transformed our family\'s life. When my mother needed care, we were overwhelmed. The caregivers are not just professional and skilled, but genuinely caring. They treat my mother with respect and dignity. We couldn\'t have asked for better. The peace of mind we have is priceless.',
-    author: 'Sarah Mitchell',
     role: 'Family of elderly care client',
+    location: 'Essex County',
   },
   {
     quote: 'The level of expertise and compassion shown by the Prime Supports team is exceptional. They treated my father like family from day one. His recovery was smooth, and we could see the dedication in every interaction. Highly recommend to anyone seeking quality care.',
-    author: 'James Chen',
     role: 'Son of rehabilitation client',
+    location: 'Bergen County',
   },
   {
     quote: 'As a healthcare facility, we trust Prime Supports completely. Their team is reliable, professional, and truly patient-centered. They seamlessly integrate with our care protocols and always go the extra mile. Excellent partnership.',
-    author: 'Dr. Patricia Wong',
-    role: 'Medical Director, Sunrise Healthcare Center',
+    role: 'Healthcare facility partner',
+    location: 'Hudson County',
   },
   {
     quote: 'My spouse had a major surgery, and Prime Supports provided exactly the support we needed during recovery. The night care services gave us peace of mind. The professionalism combined with genuine concern made all the difference.',
-    author: 'Robert Thompson',
     role: 'Spouse of post-operative care client',
+    location: 'Middlesex County',
   },
   {
     quote: 'Caring for my mother with dementia became manageable with Prime Supports. Their team understood the challenges and provided compassionate, knowledgeable care. The respite care allowed me to recharge while knowing mom was in excellent hands.',
-    author: 'Maria Garcia',
     role: 'Daughter of cognitive care client',
+    location: 'Morris County',
   },
   {
     quote: 'Prime Supports came through when we needed them most. An injury left my husband dependent, and their personal care services helped restore his dignity and independence. The team is truly special.',
-    author: 'Elizabeth Davis',
     role: 'Wife of personal care client',
+    location: 'Union County',
   },
   {
     quote: 'We\'ve worked with several home care agencies over the years, and Prime Supports stands out. The caregivers are well-trained, reliable, and compassionate. The coordination with our medical team is seamless.',
-    author: 'Dr. Michael Johnson',
-    role: 'Physician, Internal Medicine',
+    role: 'Healthcare professional',
+    location: 'Passaic County',
   },
   {
     quote: 'Outstanding service from start to finish. Prime Supports responded quickly to our request, provided multiple caregiver options, and maintained excellent communication throughout. This is what premium care looks like.',
-    author: 'Susan Williams',
-    role: 'Family member, healthcare coordinator',
+    role: 'Family member',
+    location: 'Monmouth County',
   },
   {
     quote: 'My elderly father was nervous about having a caregiver. Prime Supports matched him with someone wonderful who he\'s now genuinely fond of. The companionship has been as valuable as the physical care. Thank you.',
-    author: 'Thomas Anderson',
     role: 'Son of companion care client',
+    location: 'Camden County',
   },
 ]
 
+// const stats = [
+//   { number: '500+', label: 'Families Served' },
+//   { number: '98%', label: 'Client Satisfaction' },
+//   { number: '21', label: 'Counties Covered Statewide' },
+//   { number: '5★', label: 'Average Rating' },
+// ]
 const stats = [
-  { number: '10,000+', label: 'Families Served' },
-  { number: '98%', label: 'Client Satisfaction' },
-  { number: '50+', label: 'States Covered' },
-  { number: '5★', label: 'Average Rating' },
-]
+  { number: "98%", label: "Client Satisfaction" },
+  { number: "11", label: "Core Services" },
+  { number: "24/7", label: "Professional Support" },
+  { number: "5★", label: "Average Rating" },
+];
 
 export default function Testimonials() {
   return (
@@ -116,8 +122,8 @@ export default function Testimonials() {
               <TestimonialCard
                 key={idx}
                 quote={testimonial.quote}
-                author={testimonial.author}
                 role={testimonial.role}
+                location={testimonial.location}
               />
             ))}
           </div>
@@ -128,7 +134,7 @@ export default function Testimonials() {
               Experience the Prime Supports Difference
             </h2>
             <p className="subtitle-text text-xl mb-8 max-w-2xl mx-auto">
-              Join thousands of families who have chosen premium healthcare support for their loved ones.
+              Join hundreds of New Jersey families who have chosen premium healthcare support for their loved ones.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

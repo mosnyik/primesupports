@@ -1,17 +1,13 @@
-import Image from 'next/image'
-
 interface TestimonialCardProps {
   quote: string
-  author: string
   role: string
-  image?: string
+  location: string
 }
 
 export function TestimonialCard({
   quote,
-  author,
   role,
-  image,
+  location,
 }: TestimonialCardProps) {
   return (
     <div className="relative bg-secondary/15  rounded-2xl border border-secondary/10 p-8 shadow-md hover:shadow-lg transition-all duration-300 premium-hover">
@@ -23,18 +19,15 @@ export function TestimonialCard({
         {quote}
       </p>
 
-      {/* Author info */}
-      <div className="flex items-center gap-4 pt-6 border-t border-secondary/10">
-        {image && (
-          <div className="relative w-12 h-12 rounded-full overflow-hidden flex-shrink-0">
-            <Image src={image} alt={author} fill className="object-cover" />
-          </div>
-        )}
-
+      {/* Client info */}
+      <div className="flex items-center justify-between pt-6 border-t border-secondary/10">
         <div>
-          <p className="font-serif font-semibold text-primary">{author}</p>
-          <p className="text-xs text-foreground/60 font-light">{role}</p>
+          <p className="font-serif font-semibold text-primary">{role}</p>
+          <p className="text-xs text-foreground/60 font-light flex items-center gap-1">
+            <span>📍</span> {location}, NJ
+          </p>
         </div>
+        <div className="text-secondary/70 text-sm font-medium">Verified Client</div>
       </div>
 
       {/* Stars */}
