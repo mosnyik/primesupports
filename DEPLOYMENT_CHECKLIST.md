@@ -128,9 +128,8 @@
 ## Environment Variables Needed
 
 ```env
-# Email Service (choose one)
-NEXT_PUBLIC_EMAIL_SERVICE_KEY=your_key_here
-NEXT_PUBLIC_EMAIL_FROM=info@primesupportsusa.com
+# Email Service (Resend - required for forms)
+RESEND_API_KEY=re_xxxxxxxxxxxx
 
 # Optional Analytics
 NEXT_PUBLIC_GA_ID=your_ga_id
@@ -138,9 +137,18 @@ NEXT_PUBLIC_GA_ID=your_ga_id
 # Optional CRM
 NEXT_PUBLIC_CRM_API_KEY=your_crm_key
 
-# Development
+# App URL
 NEXT_PUBLIC_APP_URL=https://primesupportsusa.com
 ```
+
+## API Endpoints
+
+| Endpoint | Method | Purpose |
+|----------|--------|---------|
+| `/api/contact` | POST | Contact form submissions |
+| `/api/request-care` | POST | Care request submissions |
+| `/api/careers` | POST | Job applications |
+| `/api/testimonials` | POST | Testimonial submissions |
 
 ## Maintenance Schedule
 

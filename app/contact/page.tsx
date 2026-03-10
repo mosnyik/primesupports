@@ -70,13 +70,22 @@ export default function Contact() {
         return
       }
 
-      console.log('Contact form submitted:', formData)
-      
-      // Simulate API call
-      await new Promise(resolve => setTimeout(resolve, 1000))
+      const response = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(formData),
+      })
+
+      const result = await response.json()
+
+      if (!response.ok) {
+        setError(result.error || 'Something went wrong. Please try again.')
+        setLoading(false)
+        return
+      }
 
       setSubmitted(true)
-      
+
       setTimeout(() => {
         setFormData({
           fullName: '',

@@ -246,12 +246,19 @@ export default function RequestCare() {
         phone: normalizePhone(formData.phone),
       }
 
-      // Here you would typically send to a backend API
-      // For now, we'll just show success
-      console.log('Form submitted:', submissionData)
+      const response = await fetch('/api/request-care', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(submissionData),
+      })
 
-      // Simulate API call
-      await new Promise(resolve => setTimeout(resolve, 1000))
+      const result = await response.json()
+
+      if (!response.ok) {
+        setError(result.error || 'Something went wrong. Please try again.')
+        setLoading(false)
+        return
+      }
 
       setSubmitted(true)
 
