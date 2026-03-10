@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Prime Supports & Care | Where Support Meets Compassion',
     description: 'Compassionate support services helping individuals with developmental disabilities grow, connect, and thrive.',
-    url: 'https://primesupports.com',
+    url: 'https://primesupportsusa.com',
     type: 'website',
   },
 }

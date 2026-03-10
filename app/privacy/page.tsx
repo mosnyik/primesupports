@@ -28,7 +28,7 @@ export default function PrivacyPolicy() {
               <div>
                 <h2 className="font-serif text-2xl font-bold text-primary mb-4">Introduction</h2>
                 <p>
-                  Prime Supports & Care LLC ("we", "our", or "us") operates the primesupports.com website. This page informs you of our policies regarding the collection, use, and disclosure of personal data when you use our website.
+                  Prime Supports & Care LLC ("we", "our", or "us") operates the primesupportsusa.com website. This page informs you of our policies regarding the collection, use, and disclosure of personal data when you use our website.
                 </p>
               </div>
 
@@ -77,7 +77,7 @@ export default function PrivacyPolicy() {
                   If you have any questions about this Privacy Policy, please contact us:
                 </p>
                 <ul className="space-y-2 mt-4">
-                  <li>Email: info@primesupports.com</li>
+                  <li>Email: info@primesupportsusa.com</li>
                   <li>Phone: 917-455-5732</li>
                   <li>Address: 9107 Summit Way, Watchung, NJ</li>
                 </ul>

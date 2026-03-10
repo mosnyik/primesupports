@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Services | Prime Supports',
     description: 'Comprehensive community-based and healthcare support services.',
-    url: 'https://primesupports.com/services',
+    url: 'https://primesupportsusa.com/services',
     type: 'website',
   },
 }

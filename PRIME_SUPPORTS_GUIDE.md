@@ -209,9 +209,9 @@ Consider adding:
 - Annual performance optimization
 
 ### Key Contacts
-- Support: `info@primesupports.com`
-- Careers: `careers@primesupports.com`
-- Development: [Your team]
+- Support: `info@primesupportsusa.com`
+- Careers: `careers@primesupportsusa.com`
+- Development: Zorex Tech
 
 ---
 

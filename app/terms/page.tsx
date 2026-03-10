@@ -28,14 +28,14 @@ export default function TermsOfService() {
               <div>
                 <h2 className="font-serif text-2xl font-bold text-primary mb-4">1. Agreement to Terms</h2>
                 <p>
-                  By accessing and using the primesupports.com website, you accept and agree to be bound by the terms and provision of this agreement. If you do not agree to abide by the above, please do not use this service.
+                  By accessing and using the primesupportsusa.com website, you accept and agree to be bound by the terms and provision of this agreement. If you do not agree to abide by the above, please do not use this service.
                 </p>
               </div>
 
               <div>
                 <h2 className="font-serif text-2xl font-bold text-primary mb-4">2. Use License</h2>
                 <p>
-                  Permission is granted to temporarily download one copy of the materials (information or software) on the primesupports.com website for personal, non-commercial transitory viewing only. This is the grant of a license, not a transfer of title, and under this license you may not:
+                  Permission is granted to temporarily download one copy of the materials (information or software) on the primesupportsusa.com website for personal, non-commercial transitory viewing only. This is the grant of a license, not a transfer of title, and under this license you may not:
                 </p>
                 <ul className="list-disc pl-6 space-y-2 mt-4">
                   <li>Modifying or copying the materials</li>
@@ -49,21 +49,21 @@ export default function TermsOfService() {
               <div>
                 <h2 className="font-serif text-2xl font-bold text-primary mb-4">3. Disclaimer</h2>
                 <p>
-                  The materials on the primesupports.com website are provided on an "as is" basis. Prime Supports & Care makes no warranties, expressed or implied, and hereby disclaims and negates all other warranties including, without limitation, implied warranties or conditions of merchantability, fitness for a particular purpose, or non-infringement of intellectual property or other violation of rights.
+                  The materials on the primesupportsusa.com website are provided on an "as is" basis. Prime Supports & Care makes no warranties, expressed or implied, and hereby disclaims and negates all other warranties including, without limitation, implied warranties or conditions of merchantability, fitness for a particular purpose, or non-infringement of intellectual property or other violation of rights.
                 </p>
               </div>
 
               <div>
                 <h2 className="font-serif text-2xl font-bold text-primary mb-4">4. Limitations</h2>
                 <p>
-                  In no event shall Prime Supports & Care or its suppliers be liable for any damages (including, without limitation, damages for loss of data or profit, or due to business interruption,) arising out of the use or inability to use the materials on the primesupports.com Internet site, even if Prime Supports & Care or a Prime Supports & Care authorized representative has been notified orally or in writing of the possibility of such damage.
+                  In no event shall Prime Supports & Care or its suppliers be liable for any damages (including, without limitation, damages for loss of data or profit, or due to business interruption,) arising out of the use or inability to use the materials on the primesupportsusa.com Internet site, even if Prime Supports & Care or a Prime Supports & Care authorized representative has been notified orally or in writing of the possibility of such damage.
                 </p>
               </div>
 
               <div>
                 <h2 className="font-serif text-2xl font-bold text-primary mb-4">5. Accuracy of Materials</h2>
                 <p>
-                  The materials appearing on the primesupports.com website could include technical, typographical, or photographic errors. Prime Supports & Care does not warrant that any of the materials on the website are accurate, complete, or current. Prime Supports & Care may make changes to the materials contained on its website at any time without notice.
+                  The materials appearing on the primesupportsusa.com website could include technical, typographical, or photographic errors. Prime Supports & Care does not warrant that any of the materials on the website are accurate, complete, or current. Prime Supports & Care may make changes to the materials contained on its website at any time without notice.
                 </p>
               </div>
 
@@ -87,7 +87,7 @@ export default function TermsOfService() {
                   If you have questions about these Terms of Service, please contact us:
                 </p>
                 <ul className="space-y-2 mt-4">
-                  <li>Email: info@primesupports.com</li>
+                  <li>Email: info@primesupportsusa.com</li>
                   <li>Phone: 917-455-5732</li>
                   <li>Address: 9107 Summit Way, Watchung, NJ</li>
                 </ul>

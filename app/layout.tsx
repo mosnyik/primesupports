@@ -91,7 +91,7 @@ export default function RootLayout({
           content="black-translucent"
         />
         <meta name="format-detection" content="telephone=no" />
-        <link rel="canonical" href="https://primesupports.com" />
+        <link rel="canonical" href="https://primesupportsusa.com" />
         <OrganizationSchema />
       </head>
       <body className="font-sans antialiased">

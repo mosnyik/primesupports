@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Client Testimonials | Prime Supports',
     description: 'Real stories from families we serve.',
-    url: 'https://primesupports.com/testimonials',
+    url: 'https://primesupportsusa.com/testimonials',
     type: 'website',
   },
 }

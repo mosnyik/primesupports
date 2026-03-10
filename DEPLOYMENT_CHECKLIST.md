@@ -3,7 +3,7 @@
 ## Pre-Launch Tasks
 
 ### Domain & Hosting
-- [ ] Purchase or transfer custom domain (primesupports.com)
+- [ ] Purchase or transfer custom domain (primesupportsusa.com)
 - [ ] Connect domain to Vercel project
 - [ ] Set up SSL/TLS certificate (automatic on Vercel)
 - [ ] Configure DNS records
@@ -130,7 +130,7 @@
 ```env
 # Email Service (choose one)
 NEXT_PUBLIC_EMAIL_SERVICE_KEY=your_key_here
-NEXT_PUBLIC_EMAIL_FROM=info@primesupports.com
+NEXT_PUBLIC_EMAIL_FROM=info@primesupportsusa.com
 
 # Optional Analytics
 NEXT_PUBLIC_GA_ID=your_ga_id
@@ -139,7 +139,7 @@ NEXT_PUBLIC_GA_ID=your_ga_id
 NEXT_PUBLIC_CRM_API_KEY=your_crm_key
 
 # Development
-NEXT_PUBLIC_APP_URL=https://primesupports.com
+NEXT_PUBLIC_APP_URL=https://primesupportsusa.com
 ```
 
 ## Maintenance Schedule
@@ -172,7 +172,7 @@ NEXT_PUBLIC_APP_URL=https://primesupports.com
 - Vercel Dashboard: https://vercel.com/dashboard
 - Google Search Console: https://search.google.com/search-console
 - Google Analytics: https://analytics.google.com
-- Website: https://primesupports.com
+- Website: https://primesupportsusa.com
 - Repository: [Your GitHub repo]
 
 ## Troubleshooting

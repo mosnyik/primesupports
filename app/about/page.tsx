@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'About Prime Supports & Care',
     description: 'Empowering individuals with developmental disabilities through compassionate, professional support.',
-    url: 'https://primesupports.com/about',
+    url: 'https://primesupportsusa.com/about',
     type: 'website',
   },
 }

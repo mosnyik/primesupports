@@ -16,7 +16,7 @@ const metadata = {
   openGraph: {
     title: 'Contact Prime Supports & Care | Watchung, NJ',
     description: 'Get in touch with Prime Supports & Care LLC in Watchung, NJ.',
-    url: 'https://primesupports.com/contact',
+    url: 'https://primesupportsusa.com/contact',
     type: 'website',
   },
 }

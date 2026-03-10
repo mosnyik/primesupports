@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Careers | Prime Supports',
     description: 'Join our team and make a difference in healthcare.',
-    url: 'https://primesupports.com/careers',
+    url: 'https://primesupportsusa.com/careers',
     type: 'website',
   },
 }
@@ -212,7 +212,7 @@ export default function Careers() {
                 </div>
 
                 <Link
-                  href={`mailto:careers@primesupports.com?subject=Application for ${position.title}`}
+                  href={`mailto:careers@primesupportsusa.com?subject=Application for ${position.title}`}
                   className="inline-block px-6 py-2 bg-secondary text-white rounded-lg hover:bg-primary transition-all duration-300 font-body font-medium text-sm"
                 >
                   Apply Now
@@ -227,7 +227,7 @@ export default function Careers() {
               qualified healthcare professionals.
             </p>
             <Link
-              href="mailto:careers@primesupports.com"
+              href="mailto:careers@primesupportsusa.com"
               className="inline-block px-6 py-2 border-2 border-secondary text-secondary hover:bg-secondary hover:text-white rounded-lg transition-all duration-300 font-body font-medium"
             >
               Submit Your Resume
@@ -305,7 +305,7 @@ export default function Careers() {
           </p>
 
           <Link
-            href="mailto:careers@primesupports.com"
+            href="mailto:careers@primesupportsusa.com"
             className="inline-block px-8 py-3 bg-secondary text-white rounded-lg hover:bg-primary transition-all duration-300 font-body font-medium shadow-lg hover:shadow-xl"
           >
             Apply Now

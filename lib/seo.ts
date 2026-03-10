@@ -76,7 +76,7 @@ export const getPageKeywords = (pageType: string, state?: string): string => {
 }
 
 export const getCanonicalUrl = (path: string): string => {
-  return `https://primesupports.com${path}`
+  return `https://primesupportsusa.com${path}`
 }
 
 export const generateBreadcrumbSchema = (items: { name: string; url: string }[]) => {

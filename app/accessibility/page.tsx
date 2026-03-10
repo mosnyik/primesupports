@@ -91,7 +91,7 @@ export default function Accessibility() {
                   If you experience any accessibility challenges or have suggestions for improvement, please contact us. We take your feedback seriously and will work to address any issues:
                 </p>
                 <ul className="space-y-2 mt-4">
-                  <li>Email: info@primesupports.com</li>
+                  <li>Email: info@primesupportsusa.com</li>
                   <li>Phone: 917-455-5732</li>
                   <li>Address: 9107 Summit Way, Watchung, NJ</li>
                 </ul>
