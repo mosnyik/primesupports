@@ -1,6 +1,6 @@
 'use client'
 
-import { useState } from 'react'
+import { useState, useRef, useEffect } from 'react'
 import { ChevronDown } from 'lucide-react'
 import Link from 'next/link'
 
@@ -16,10 +16,27 @@ interface ServiceDropdownProps {
 
 export function ServiceDropdown({ services, currentServiceId }: ServiceDropdownProps) {
   const [isOpen, setIsOpen] = useState(false)
+  const dropdownRef = useRef<HTMLDivElement>(null)
   const currentService = services.find(s => s.id === currentServiceId)
 
+  useEffect(() => {
+    function handleClickOutside(event: MouseEvent) {
+      if (dropdownRef.current && !dropdownRef.current.contains(event.target as Node)) {
+        setIsOpen(false)
+      }
+    }
+
+    if (isOpen) {
+      document.addEventListener('mousedown', handleClickOutside)
+    }
+
+    return () => {
+      document.removeEventListener('mousedown', handleClickOutside)
+    }
+  }, [isOpen])
+
   return (
-    <div className="relative inline-block w-full md:w-auto">
+    <div ref={dropdownRef} className="relative inline-block w-full md:w-auto">
       <button
         onClick={() => setIsOpen(!isOpen)}
         className="w-full md:w-64 px-4 py-3 bg-secondary/15 border border-secondary/20 rounded-lg font-body text-sm flex items-center justify-between hover:border-secondary transition-colors"
@@ -33,7 +50,7 @@ export function ServiceDropdown({ services, currentServiceId }: ServiceDropdownP
       </button>
 
       {isOpen && (
-        <div className="absolute top-full left-0 right-0 mt-2 bg-secondary border border-secondary/20 rounded-lg shadow-lg z-50">
+        <div className="absolute top-full left-0 right-0 mt-2 bg-card border border-border rounded-lg shadow-lg z-50">
           <ul className="max-h-96 overflow-y-auto">
             {services.map((service, idx) => (
               <li key={service.id}>
@@ -41,9 +58,9 @@ export function ServiceDropdown({ services, currentServiceId }: ServiceDropdownP
                   href={`/services/${service.id}`}
                   className={`block px-4 py-3 font-body text-sm transition-colors ${
                     service.id === currentServiceId
-                      ? 'bg-secondary/10 text-secondary font-semibold'
-                      : 'text-foreground/70 hover:bg-secondary/5 hover:text-primary'
-                  } ${idx < services.length - 1 ? 'border-b border-secondary/10' : ''}`}
+                      ? 'bg-secondary/20 text-secondary font-semibold'
+                      : 'text-card-foreground hover:bg-secondary/10 hover:text-secondary'
+                  } ${idx < services.length - 1 ? 'border-b border-border' : ''}`}
                   onClick={() => setIsOpen(false)}
                 >
                   {service.title}

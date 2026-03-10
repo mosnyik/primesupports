@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { useState } from "react";
+import { useState, useRef, useEffect } from "react";
 import { usePathname } from "next/navigation";
 import { Menu, X, ChevronDown } from "lucide-react";
 import { CallButton } from "./call-button";
@@ -13,6 +13,29 @@ export function Header() {
   const [isOpen, setIsOpen] = useState(false);
   const [isServicesOpen, setIsServicesOpen] = useState(false);
   const pathname = usePathname();
+  const mobileMenuRef = useRef<HTMLDivElement>(null);
+  const menuButtonRef = useRef<HTMLButtonElement>(null);
+
+  useEffect(() => {
+    function handleClickOutside(event: MouseEvent) {
+      if (
+        mobileMenuRef.current &&
+        !mobileMenuRef.current.contains(event.target as Node) &&
+        menuButtonRef.current &&
+        !menuButtonRef.current.contains(event.target as Node)
+      ) {
+        setIsOpen(false);
+      }
+    }
+
+    if (isOpen) {
+      document.addEventListener("mousedown", handleClickOutside);
+    }
+
+    return () => {
+      document.removeEventListener("mousedown", handleClickOutside);
+    };
+  }, [isOpen]);
 
   const navItems = [
     { href: "/", label: "Home" },
@@ -78,20 +101,20 @@ export function Header() {
                   </Link>
 
                   {/* Services Dropdown */}
-                  <div className="absolute left-0 mt-0 w-56 bg-secondary/10 rounded-xl shadow-xl border border-secondary/10 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 py-2 z-50">
+                  <div className="absolute left-0 mt-0 w-56 bg-card rounded-xl shadow-xl border border-border opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 py-2 z-50">
                     <Link
                       href="/services"
-                      className="block px-4 py-2 text-sm font-body text-foreground/70 hover:text-secondary hover:bg-secondary/5 transition-colors"
+                      className="block px-4 py-2 text-sm font-body text-card-foreground hover:text-secondary hover:bg-secondary/10 transition-colors"
                     >
                       All Services
                     </Link>
-                    <div className="border-t border-secondary/10 my-2"></div>
+                    <div className="border-t border-border my-2"></div>
                     <div className="max-h-60 overflow-y-auto">
                       {servicesData.map((service) => (
                         <Link
                           key={service.id}
                           href={`/services/${service.id}`}
-                          className="block px-4 py-2 text-sm font-body text-foreground/70 hover:text-secondary hover:bg-secondary/5 transition-colors"
+                          className="block px-4 py-2 text-sm font-body text-card-foreground hover:text-secondary hover:bg-secondary/10 transition-colors"
                         >
                           {service.title}
                         </Link>
@@ -132,6 +155,7 @@ export function Header() {
 
           {/* Mobile Menu Button */}
           <button
+            ref={menuButtonRef}
             className="md:hidden p-2 text-primary hover:bg-secondary/10 rounded-lg transition-colors"
             onClick={() => setIsOpen(!isOpen)}
           >
@@ -141,7 +165,7 @@ export function Header() {
 
         {/* Mobile Navigation */}
         {isOpen && (
-          <nav className="md:hidden pb-4 space-y-3 border-t border-secondary/10 pt-4 max-h-[calc(100vh-120px)] overflow-y-auto">
+          <nav ref={mobileMenuRef} className="md:hidden pb-4 space-y-3 border-t border-secondary/10 pt-4 max-h-[calc(100vh-120px)] overflow-y-auto">
             <div className="space-y-3 px-4">
               {navItems.map((item) =>
                 item.dropdown ? (
