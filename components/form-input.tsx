@@ -8,11 +8,13 @@ interface FormInputProps {
   required?: boolean
   value?: string
   onChange?: (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => void
+  onBlur?: (e: React.FocusEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => void
   error?: string
   icon?: ReactNode
   as?: 'input' | 'textarea' | 'select'
   options?: { value: string; label: string }[]
   rows?: number
+  min?: string
 }
 
 export function FormInput({
@@ -23,13 +25,15 @@ export function FormInput({
   required = false,
   value,
   onChange,
+  onBlur,
   error,
   icon,
   as = 'input',
   options,
   rows,
+  min,
 }: FormInputProps) {
-  const baseClasses = 'w-full px-4 py-3 rounded-lg border-2 border-secondary/20 focus:border-secondary outline-none transition-colors font-body text-foreground placeholder:text-foreground/40'
+  const baseClasses = 'w-full px-4 py-3 rounded-xl border border-border bg-card text-card-foreground focus:border-secondary outline-none transition-colors font-body placeholder:text-muted-foreground'
   const errorClasses = error ? 'border-red-500 focus:border-red-500' : ''
 
   const containerClasses = 'mb-6'
@@ -51,6 +55,7 @@ export function FormInput({
           placeholder={placeholder}
           value={value}
           onChange={onChange}
+          onBlur={onBlur}
           rows={rows || 4}
           className={`${baseClasses} ${errorClasses} resize-none`}
           required={required}
@@ -61,6 +66,7 @@ export function FormInput({
           name={name}
           value={value}
           onChange={onChange}
+          onBlur={onBlur}
           className={`${baseClasses} ${errorClasses}`}
           required={required}
         >
@@ -79,8 +85,10 @@ export function FormInput({
           placeholder={placeholder}
           value={value}
           onChange={onChange}
+          onBlur={onBlur}
           className={`${baseClasses} ${errorClasses}`}
           required={required}
+          min={min}
         />
       )}
 

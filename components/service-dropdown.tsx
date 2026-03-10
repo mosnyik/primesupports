@@ -50,24 +50,23 @@ export function ServiceDropdown({ services, currentServiceId }: ServiceDropdownP
       </button>
 
       {isOpen && (
-        <div className="absolute top-full left-0 right-0 mt-2 bg-card border border-border rounded-lg shadow-lg z-50">
-          <ul className="max-h-96 overflow-y-auto">
-            {services.map((service, idx) => (
-              <li key={service.id}>
-                <Link
-                  href={`/services/${service.id}`}
-                  className={`block px-4 py-3 font-body text-sm transition-colors ${
-                    service.id === currentServiceId
-                      ? 'bg-secondary/20 text-secondary font-semibold'
-                      : 'text-card-foreground hover:bg-secondary/10 hover:text-secondary'
-                  } ${idx < services.length - 1 ? 'border-b border-border' : ''}`}
-                  onClick={() => setIsOpen(false)}
-                >
-                  {service.title}
-                </Link>
-              </li>
+        <div className="absolute top-full left-0 right-0 md:right-auto md:w-64 mt-2 bg-card border border-border rounded-xl shadow-xl py-2 z-50">
+          <div className="max-h-60 overflow-y-auto">
+            {services.map((service) => (
+              <Link
+                key={service.id}
+                href={`/services/${service.id}`}
+                className={`block px-4 py-2 font-body text-sm transition-colors ${
+                  service.id === currentServiceId
+                    ? 'bg-secondary/10 text-secondary font-semibold'
+                    : 'text-card-foreground hover:text-secondary hover:bg-secondary/10'
+                }`}
+                onClick={() => setIsOpen(false)}
+              >
+                {service.title}
+              </Link>
             ))}
-          </ul>
+          </div>
         </div>
       )}
     </div>

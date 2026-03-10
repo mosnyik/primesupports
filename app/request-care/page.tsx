@@ -33,6 +33,91 @@ interface FormData {
   message: string
 }
 
+interface FormErrors {
+  fullName?: string
+  email?: string
+  phone?: string
+  state?: string
+  serviceType?: string
+  careRecipient?: string
+  startDate?: string
+}
+
+// Validation helpers
+const validateName = (name: string): string | undefined => {
+  if (!name.trim()) return 'Name is required'
+  if (name.trim().length < 2) return 'Name must be at least 2 characters'
+  return undefined
+}
+
+const validateEmail = (email: string): string | undefined => {
+  if (!email.trim()) return 'Email is required'
+  const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
+  if (!emailRegex.test(email)) return 'Please enter a valid email address'
+  return undefined
+}
+
+const validatePhone = (phone: string): string | undefined => {
+  if (!phone.trim()) return 'Phone number is required'
+  // Remove all non-digit characters for validation
+  const digitsOnly = phone.replace(/\D/g, '')
+
+  // 10 digits (no country code)
+  if (digitsOnly.length === 10) {
+    return undefined
+  }
+
+  // 11 digits starting with 1 (e.g., 15551234567)
+  if (digitsOnly.length === 11 && digitsOnly.startsWith('1')) {
+    return undefined
+  }
+
+  // 13 digits starting with 001 (international format, e.g., 0015551234567)
+  if (digitsOnly.length === 13 && digitsOnly.startsWith('001')) {
+    return undefined
+  }
+
+  return 'Please enter a valid US phone number'
+}
+
+// Format phone number with US country code for backend
+const normalizePhone = (phone: string): string => {
+  const digitsOnly = phone.replace(/\D/g, '')
+
+  // 10 digits without country code: 5551234567 → +15551234567
+  if (digitsOnly.length === 10) {
+    return `+1${digitsOnly}`
+  }
+
+  // 11 digits with country code: 15551234567 → +15551234567
+  if (digitsOnly.length === 11 && digitsOnly.startsWith('1')) {
+    return `+${digitsOnly}`
+  }
+
+  // 13 digits with 001 prefix: 0015551234567 → +15551234567
+  if (digitsOnly.length === 13 && digitsOnly.startsWith('001')) {
+    return `+${digitsOnly.slice(2)}`
+  }
+
+  return phone
+}
+
+const validateStartDate = (date: string): string | undefined => {
+  if (!date) return undefined // Not required, but if provided must be valid
+  const selectedDate = new Date(date)
+  const today = new Date()
+  today.setHours(0, 0, 0, 0)
+  if (selectedDate < today) {
+    return 'Start date cannot be in the past'
+  }
+  return undefined
+}
+
+const validateRequired = (value: string, fieldName: string): string | undefined => {
+  if (!value.trim()) return `${fieldName} is required`
+  return undefined
+}
+
 const states = [
   'Alabama', 'Alaska', 'Arizona', 'Arkansas', 'California', 'Colorado', 'Connecticut', 'Delaware',
   'Florida', 'Georgia', 'Hawaii', 'Idaho', 'Illinois', 'Indiana', 'Iowa', 'Kansas', 'Kentucky',
@@ -78,10 +163,68 @@ export default function RequestCare() {
   const [submitted, setSubmitted] = useState(false)
   const [error, setError] = useState('')
   const [loading, setLoading] = useState(false)
+  const [formErrors, setFormErrors] = useState<FormErrors>({})
+
+  // Get today's date in YYYY-MM-DD format for min date attribute
+  const today = new Date().toISOString().split('T')[0]
+
+  const validateField = (name: string, value: string): string | undefined => {
+    switch (name) {
+      case 'fullName':
+        return validateName(value)
+      case 'email':
+        return validateEmail(value)
+      case 'phone':
+        return validatePhone(value)
+      case 'state':
+        return validateRequired(value, 'State')
+      case 'serviceType':
+        return validateRequired(value, 'Service type')
+      case 'careRecipient':
+        return validateRequired(value, 'Care recipient relationship')
+      case 'startDate':
+        return validateStartDate(value)
+      default:
+        return undefined
+    }
+  }
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
     const { name, value } = e.target
     setFormData(prev => ({ ...prev, [name]: value }))
+
+    // Clear the error for this field when user starts typing
+    if (formErrors[name as keyof FormErrors]) {
+      setFormErrors(prev => ({ ...prev, [name]: undefined }))
+    }
+  }
+
+  const handleBlur = (e: React.FocusEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
+    const { name, value } = e.target
+    const error = validateField(name, value)
+    if (error) {
+      setFormErrors(prev => ({ ...prev, [name]: error }))
+    }
+  }
+
+  const validateForm = (): boolean => {
+    const errors: FormErrors = {
+      fullName: validateName(formData.fullName),
+      email: validateEmail(formData.email),
+      phone: validatePhone(formData.phone),
+      state: validateRequired(formData.state, 'State'),
+      serviceType: validateRequired(formData.serviceType, 'Service type'),
+      careRecipient: validateRequired(formData.careRecipient, 'Care recipient relationship'),
+      startDate: validateStartDate(formData.startDate),
+    }
+
+    // Remove undefined errors
+    const filteredErrors = Object.fromEntries(
+      Object.entries(errors).filter(([_, v]) => v !== undefined)
+    ) as FormErrors
+
+    setFormErrors(filteredErrors)
+    return Object.keys(filteredErrors).length === 0
   }
 
   const handleSubmit = async (e: React.FormEvent) => {
@@ -90,22 +233,28 @@ export default function RequestCare() {
     setError('')
 
     try {
-      // Validation
-      if (!formData.fullName || !formData.email || !formData.phone || !formData.state || !formData.serviceType || !formData.careRecipient) {
-        setError('Please fill in all required fields.')
+      // Validate all fields
+      if (!validateForm()) {
+        setError('Please fix the errors above before submitting.')
         setLoading(false)
         return
       }
 
+      // Prepare data for backend with normalized phone number
+      const submissionData = {
+        ...formData,
+        phone: normalizePhone(formData.phone),
+      }
+
       // Here you would typically send to a backend API
       // For now, we'll just show success
-      console.log('Form submitted:', formData)
-      
+      console.log('Form submitted:', submissionData)
+
       // Simulate API call
       await new Promise(resolve => setTimeout(resolve, 1000))
 
       setSubmitted(true)
-      
+
       // Reset form after 5 seconds
       setTimeout(() => {
         setFormData({
@@ -119,6 +268,7 @@ export default function RequestCare() {
           duration: '',
           message: '',
         })
+        setFormErrors({})
         setSubmitted(false)
       }, 5000)
     } catch (err) {
@@ -185,6 +335,8 @@ export default function RequestCare() {
                     required
                     value={formData.fullName}
                     onChange={handleChange}
+                    onBlur={handleBlur}
+                    error={formErrors.fullName}
                   />
                   <FormInput
                     label="Email Address"
@@ -194,6 +346,8 @@ export default function RequestCare() {
                     required
                     value={formData.email}
                     onChange={handleChange}
+                    onBlur={handleBlur}
+                    error={formErrors.email}
                   />
                   <FormInput
                     label="Phone Number"
@@ -203,6 +357,8 @@ export default function RequestCare() {
                     required
                     value={formData.phone}
                     onChange={handleChange}
+                    onBlur={handleBlur}
+                    error={formErrors.phone}
                   />
                   <FormInput
                     label="State"
@@ -212,6 +368,8 @@ export default function RequestCare() {
                     required
                     value={formData.state}
                     onChange={handleChange}
+                    onBlur={handleBlur}
+                    error={formErrors.state}
                     options={states.map((s) => ({ value: s, label: s }))}
                   />
                 </div>
@@ -232,6 +390,8 @@ export default function RequestCare() {
                     required
                     value={formData.serviceType}
                     onChange={handleChange}
+                    onBlur={handleBlur}
+                    error={formErrors.serviceType}
                     options={services}
                   />
                   <FormInput
@@ -254,6 +414,8 @@ export default function RequestCare() {
                     required
                     value={formData.careRecipient}
                     onChange={handleChange}
+                    onBlur={handleBlur}
+                    error={formErrors.careRecipient}
                   />
                   <FormInput
                     label="Preferred Start Date"
@@ -261,6 +423,9 @@ export default function RequestCare() {
                     type="date"
                     value={formData.startDate}
                     onChange={handleChange}
+                    onBlur={handleBlur}
+                    error={formErrors.startDate}
+                    min={today}
                   />
                 </div>
               </div>
