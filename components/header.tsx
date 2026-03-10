@@ -141,11 +141,41 @@ export function Header() {
 
         {/* Mobile Navigation */}
         {isOpen && (
-          <nav className="md:hidden pb-4 space-y-3 border-t border-secondary/10 pt-4">
-            {navItems.map((item) =>
-              item.dropdown ? (
-                <div key={item.href} className="space-y-2">
+          <nav className="md:hidden pb-4 space-y-3 border-t border-secondary/10 pt-4 max-h-[calc(100vh-120px)] overflow-y-auto">
+            <div className="space-y-3 px-4">
+              {navItems.map((item) =>
+                item.dropdown ? (
+                  <div key={item.href} className="space-y-2">
+                    <Link
+                      href={item.href}
+                      className={`block font-body py-2 transition-colors pl-2 border-l-2 ${
+                        isActive(item.href)
+                          ? "text-secondary font-semibold border-l-secondary"
+                          : "text-foreground/70 hover:text-primary border-l-transparent"
+                      }`}
+                      onClick={() => setIsOpen(false)}
+                    >
+                      {item.label}
+                    </Link>
+                    <div className="pl-6 space-y-2 text-sm">
+                      {/* <div className="max-h-60 overflow-y-auto"> */}
+                      <div className="pl-6 space-y-2 text-sm max-h-48 overflow-y-auto">
+                        {servicesData.map((service) => (
+                          <Link
+                            key={service.id}
+                            href={`/services/${service.id}`}
+                            className="block py-1 text-foreground/70 hover:text-secondary transition-colors"
+                            onClick={() => setIsOpen(false)}
+                          >
+                            {service.title}
+                          </Link>
+                        ))}
+                      </div>
+                    </div>
+                  </div>
+                ) : (
                   <Link
+                    key={item.href}
                     href={item.href}
                     className={`block font-body py-2 transition-colors pl-2 border-l-2 ${
                       isActive(item.href)
@@ -156,43 +186,23 @@ export function Header() {
                   >
                     {item.label}
                   </Link>
-                  <div className="pl-6 space-y-2 text-sm">
-                    <div className="max-h-60 overflow-y-auto">
-                      {servicesData.map((service) => (
-                        <Link
-                          key={service.id}
-                          href={`/services/${service.id}`}
-                          className="block py-1 text-foreground/70 hover:text-secondary transition-colors"
-                          onClick={() => setIsOpen(false)}
-                        >
-                          {service.title}
-                        </Link>
-                      ))}
-                    </div>
-                  </div>
+                ),
+              )}
+              {/* Mobile Theme Toggle and Call Button */}
+              <div className="flex items-center gap-3 pt-3 pb-3 border-t border-b border-secondary/10">
+                <div className="flex-1">
+                  <ThemeToggle />
                 </div>
-              ) : (
-                <Link
-                  key={item.href}
-                  href={item.href}
-                  className={`block font-body py-2 transition-colors pl-2 border-l-2 ${
-                    isActive(item.href)
-                      ? "text-secondary font-semibold border-l-secondary"
-                      : "text-foreground/70 hover:text-primary border-l-transparent"
-                  }`}
-                  onClick={() => setIsOpen(false)}
-                >
-                  {item.label}
-                </Link>
-              ),
-            )}
-            <Link
-              href="/request-care"
-              className="block px-6 py-2 bg-secondary text-white rounded-lg hover:bg-primary font-body text-center transition-all duration-200"
-              onClick={() => setIsOpen(false)}
-            >
-              Request Care
-            </Link>
+                <CallButton variant="header" />
+              </div>
+              <Link
+                href="/request-care"
+                className="block px-6 py-2 bg-secondary text-white rounded-lg hover:bg-primary font-body text-center transition-all duration-200"
+                onClick={() => setIsOpen(false)}
+              >
+                Request Care
+              </Link>
+            </div>
           </nav>
         )}
       </div>

@@ -122,4 +122,93 @@
   body {
     @apply bg-background text-foreground;
   }
+
+ h1, h2, h3, h4, h5, h6 {
+    @apply font-serif tracking-tight;
+  }
+
+  /* Scrollbar Styling - Hide by default, show on hover/scroll */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--secondary);
+    border-radius: 4px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--primary);
+    opacity: 1;
+  }
+
+  /* Show scrollbar on hover or active scroll */
+  *:hover::-webkit-scrollbar-thumb {
+    opacity: 0.6;
+  }
+
+  *:active::-webkit-scrollbar-thumb {
+    opacity: 0.8;
+  }
+
+  /* Firefox scrollbar styling */
+  * {
+    scrollbar-color: rgba(196, 165, 116, 0) transparent;
+    scrollbar-width: thin;
+    transition: scrollbar-color 0.3s ease;
+  }
+
+  *:hover {
+    scrollbar-color: rgba(196, 165, 116, 0.6) transparent;
+  }
+
+  *:active {
+    scrollbar-color: rgba(196, 165, 116, 0.8) transparent;
+  }
+
+  /* Dark mode scrollbar */
+  .dark::-webkit-scrollbar-thumb {
+    background: var(--secondary);
+  }
+
+  .dark::-webkit-scrollbar-thumb:hover {
+    background: var(--accent);
+  }
+}
+
+@layer components {
+  .premium-gradient {
+    @apply bg-gradient-to-b from-primary/10 to-secondary/5;
+  }
+  
+  .gold-accent {
+    @apply text-secondary border-secondary;
+  }
+  
+  .premium-border {
+    @apply border border-secondary/20;
+  }
+  
+  .premium-shadow {
+    @apply shadow-lg shadow-secondary/10;
+  }
+  
+  .premium-hover {
+    @apply transition-all duration-300 hover:shadow-xl hover:shadow-secondary/20;
+  }
+  
+  .ornate-divider {
+    @apply h-px bg-gradient-to-r from-transparent via-secondary/20 to-transparent;
+  }
+  
+  .subtitle-text {
+    @apply text-muted-foreground font-light tracking-wide;
+  }
 }
