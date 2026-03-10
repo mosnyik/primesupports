@@ -212,20 +212,17 @@ export function Header() {
                   </Link>
                 ),
               )}
-              {/* Mobile Theme Toggle and Call Button */}
-              <div className="flex items-center gap-3 pt-3 pb-3 border-t border-b border-secondary/10">
-                <div className="flex-1">
-                  <ThemeToggle />
-                </div>
-                <CallButton variant="header" />
+              {/* Mobile Theme Toggle and Request Care */}
+              <div className="flex items-center gap-3 pt-3 border-t border-secondary/10">
+                <ThemeToggle />
+                <Link
+                  href="/request-care"
+                  className="flex-1 px-6 py-2 bg-secondary text-white rounded-lg hover:bg-primary font-body text-center transition-all duration-200"
+                  onClick={() => setIsOpen(false)}
+                >
+                  Request Care
+                </Link>
               </div>
-              <Link
-                href="/request-care"
-                className="block px-6 py-2 bg-secondary text-white rounded-lg hover:bg-primary font-body text-center transition-all duration-200"
-                onClick={() => setIsOpen(false)}
-              >
-                Request Care
-              </Link>
             </div>
           </nav>
         )}
