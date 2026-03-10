@@ -16,7 +16,7 @@ const metadata = {
   openGraph: {
     title: 'Request Care | Prime Supports',
     description: 'Request premium healthcare support services.',
-    url: 'https://primesupports.com/request-care',
+    url: 'https://primesupportsusa.com/request-care',
     type: 'website',
   },
 }
