@@ -201,8 +201,8 @@ export default function Home() {
 
             <div className="grid md:grid-cols-3 gap-8">
               <div className="space-y-2">
-                <p className="text-4xl font-bold text-secondary">4</p>
-                <p className="text-foreground/60 font-body">NJ Counties Served</p>
+                <p className="text-4xl font-bold text-secondary">All</p>
+                <p className="text-foreground/60 font-body">Counties</p>
               </div>
               <div className="space-y-2">
                 <p className="text-4xl font-bold text-secondary">11</p>
