@@ -165,7 +165,6 @@ export default function Home() {
             {services.map((service, idx) => (
               <ServiceCard
                 key={idx}
-                icon={service.icon}
                 title={service.title}
                 description={service.description}
                 benefits={service.benefits}
