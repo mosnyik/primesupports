@@ -16,51 +16,176 @@ export const metadata: Metadata = {
   },
 }
 
+// const positions = [
+//   {
+//     title: 'Certified Nursing Assistant (CNA)',
+//     location: 'Multiple States',
+//     type: 'Full-time / Part-time',
+//     description: 'Provide personal care and assistance to clients under nursing supervision.',
+//     requirements: ['CNA Certification', 'High School Diploma/GED', 'Background Check'],
+//   },
+//   {
+//     title: 'Licensed Practical Nurse (LPN)',
+//     location: 'Multiple States',
+//     type: 'Full-time',
+//     description: 'Deliver professional medical care and coordinate with healthcare providers.',
+//     requirements: ['LPN License', 'Current CPR Certification', '2+ years experience'],
+//   },
+//   {
+//     title: 'Registered Nurse (RN)',
+//     location: 'Multiple States',
+//     type: 'Full-time / Part-time',
+//     description: 'Lead care teams and provide specialized medical support and oversight.',
+//     requirements: ['RN License', 'BSN preferred', 'Clinical experience required'],
+//   },
+//   {
+//     title: 'Home Health Aide',
+//     location: 'Multiple States',
+//     type: 'Full-time / Part-time',
+//     description: 'Assist clients with daily living activities and provide companionship.',
+//     requirements: ['HHA Certification', 'Reliability and compassion', 'Transportation'],
+//   },
+//   {
+//     title: 'Care Coordinator',
+//     location: 'Remote / Regional',
+//     type: 'Full-time',
+//     description: 'Coordinate care plans and manage client relationships and scheduling.',
+//     requirements: ['Healthcare background', 'Administrative skills', 'Communication excellence'],
+//   },
+//   {
+//     title: 'Regional Operations Manager',
+//     location: 'Multiple States',
+//     type: 'Full-time',
+//     description: 'Lead regional teams and ensure quality care delivery across territories.',
+//     requirements: ['Healthcare management experience', 'Leadership skills', 'Strategic planning'],
+//   },
+// ]
 const positions = [
   {
-    title: 'Certified Nursing Assistant (CNA)',
-    location: 'Multiple States',
-    type: 'Full-time / Part-time',
-    description: 'Provide personal care and assistance to clients under nursing supervision.',
-    requirements: ['CNA Certification', 'High School Diploma/GED', 'Background Check'],
+    title: "Direct Support Professional (DSP)",
+    location: "Multiple States",
+    type: "Full-time / Part-time",
+    description:
+      "Provide direct personal care, community support, and daily living assistance to individuals with developmental disabilities.",
+    requirements: [
+      "High School Diploma/GED",
+      "Background Check",
+      "Compassion and reliability",
+      "Communication skills",
+    ],
   },
   {
-    title: 'Licensed Practical Nurse (LPN)',
-    location: 'Multiple States',
-    type: 'Full-time',
-    description: 'Deliver professional medical care and coordinate with healthcare providers.',
-    requirements: ['LPN License', 'Current CPR Certification', '2+ years experience'],
+    title: "Registered Behavioral Technician (RBT)",
+    location: "Multiple States",
+    type: "Full-time / Part-time",
+    description:
+      "Implement behavior change programs under supervision of behavior analysts. Collect data and support therapeutic interventions.",
+    requirements: [
+      "RBT Certification",
+      "40-hour training completed",
+      "Current CPR/BLS",
+      "Background Check",
+    ],
   },
   {
-    title: 'Registered Nurse (RN)',
-    location: 'Multiple States',
-    type: 'Full-time / Part-time',
-    description: 'Lead care teams and provide specialized medical support and oversight.',
-    requirements: ['RN License', 'BSN preferred', 'Clinical experience required'],
+    title: "Behavioral Analyst (BA)",
+    location: "Multiple States",
+    type: "Full-time",
+    description:
+      "Analyze behavior patterns, develop intervention plans, and supervise behavioral technicians. Support skill development and behavioral goals.",
+    requirements: [
+      "Bachelor's degree in psychology or related field",
+      "Behavioral analysis experience",
+      "Leadership skills",
+      "Certification preferred",
+    ],
   },
   {
-    title: 'Home Health Aide',
-    location: 'Multiple States',
-    type: 'Full-time / Part-time',
-    description: 'Assist clients with daily living activities and provide companionship.',
-    requirements: ['HHA Certification', 'Reliability and compassion', 'Transportation'],
+    title: "Board Certified Behavior Analyst (BCBA)",
+    location: "Multiple States",
+    type: "Full-time",
+    description:
+      "Lead behavior analysis team, design evidence-based intervention programs, and provide clinical oversight. Shape organizational standards.",
+    requirements: [
+      "BCBA Certification",
+      "Master's degree preferred",
+      "3+ years experience",
+      "Supervision certification",
+    ],
   },
   {
-    title: 'Care Coordinator',
-    location: 'Remote / Regional',
-    type: 'Full-time',
-    description: 'Coordinate care plans and manage client relationships and scheduling.',
-    requirements: ['Healthcare background', 'Administrative skills', 'Communication excellence'],
+    title: "Certified Nursing Assistant (CNA)",
+    location: "Multiple States",
+    type: "Full-time / Part-time",
+    description:
+      "Provide personal care and assistance to clients under nursing supervision.",
+    requirements: [
+      "CNA Certification",
+      "High School Diploma/GED",
+      "Background Check",
+    ],
   },
   {
-    title: 'Regional Operations Manager',
-    location: 'Multiple States',
-    type: 'Full-time',
-    description: 'Lead regional teams and ensure quality care delivery across territories.',
-    requirements: ['Healthcare management experience', 'Leadership skills', 'Strategic planning'],
+    title: "Licensed Practical Nurse (LPN)",
+    location: "Multiple States",
+    type: "Full-time",
+    description:
+      "Deliver professional medical care and coordinate with healthcare providers.",
+    requirements: [
+      "LPN License",
+      "Current CPR Certification",
+      "2+ years experience",
+    ],
   },
-]
-
+  {
+    title: "Registered Nurse (RN)",
+    location: "Multiple States",
+    type: "Full-time / Part-time",
+    description:
+      "Lead care teams and provide specialized medical support and oversight.",
+    requirements: [
+      "RN License",
+      "BSN preferred",
+      "Clinical experience required",
+    ],
+  },
+  {
+    title: "Home Health Aide",
+    location: "Multiple States",
+    type: "Full-time / Part-time",
+    description:
+      "Assist clients with daily living activities and provide companionship.",
+    requirements: [
+      "HHA Certification",
+      "Reliability and compassion",
+      "Transportation",
+    ],
+  },
+  {
+    title: "Care Coordinator",
+    location: "Remote / Regional",
+    type: "Full-time",
+    description:
+      "Coordinate care plans and manage client relationships and scheduling.",
+    requirements: [
+      "Healthcare background",
+      "Administrative skills",
+      "Communication excellence",
+    ],
+  },
+  {
+    title: "Regional Operations Manager",
+    location: "Multiple States",
+    type: "Full-time",
+    description:
+      "Lead regional teams and ensure quality care delivery across territories.",
+    requirements: [
+      "Healthcare management experience",
+      "Leadership skills",
+      "Strategic planning",
+    ],
+  },
+];
 const benefits = [
   { title: 'Competitive Pay', description: 'Above-market compensation for healthcare professionals' },
   { title: 'Health Benefits', description: 'Comprehensive medical, dental, and vision coverage' },
