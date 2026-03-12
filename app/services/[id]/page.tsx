@@ -13,7 +13,8 @@ export async function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }: { params: { id: string } }): Promise<Metadata> {
-  const service = servicesData.find(s => s.id === params.id)
+ const serviceId = await params;
+  const service = servicesData.find(s => s.id === serviceId.id)
   
   if (!service) {
     return {
@@ -171,21 +172,21 @@ export default async function ServiceDetail({ params }: { params: { id: string }
               </ul>
             </div>
             
-            <div className="grid grid-cols-2 gap-6">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
               <div className="p-6 rounded-xl bg-secondary/5 border border-secondary/10">
-                <div className="text-4xl font-bold text-secondary mb-2">Tailored</div>
+                <div className="text-2xl sm:text-4xl font-bold text-secondary mb-2">Tailored</div>
                 <p className="text-foreground/70 font-body text-sm">Customized to individual needs</p>
               </div>
               <div className="p-6 rounded-xl bg-secondary/5 border border-secondary/10">
-                <div className="text-4xl font-bold text-secondary mb-2">Professional</div>
+                <div className="text-2xl sm:text-4xl font-bold text-secondary mb-2">Professional</div>
                 <p className="text-foreground/70 font-body text-sm">Delivered by trained experts</p>
               </div>
               <div className="p-6 rounded-xl bg-secondary/5 border border-secondary/10">
-                <div className="text-4xl font-bold text-secondary mb-2">Compassionate</div>
+                <div className="text-2xl sm:text-4xl font-bold text-secondary mb-2">Compassionate</div>
                 <p className="text-foreground/70 font-body text-sm">Delivered with care and respect</p>
               </div>
               <div className="p-6 rounded-xl bg-secondary/5 border border-secondary/10">
-                <div className="text-4xl font-bold text-secondary mb-2">Effective</div>
+                <div className="text-2xl sm:text-4xl font-bold text-secondary mb-2">Effective</div>
                 <p className="text-foreground/70 font-body text-sm">Measurable positive outcomes</p>
               </div>
             </div>

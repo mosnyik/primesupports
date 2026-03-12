@@ -33,7 +33,7 @@ export default function Services() {
               Our Services
             </h1>
             <p className="subtitle-text text-xl">
-              We offer 11 comprehensive support services designed to help
+              We offer {servicesData.length} comprehensive support services designed to help
               individuals with developmental disabilities achieve independence,
               build community connections, and reach their goals.
             </p>

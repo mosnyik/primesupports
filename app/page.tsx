@@ -6,6 +6,7 @@ import { ServiceCard } from '@/components/service-card'
 import { TestimonialCard } from '@/components/testimonial-card'
 import { CallButton } from '@/components/call-button'
 import { Footer } from '@/components/footer'
+import { servicesData } from '@/lib/services-data'
 import Link from 'next/link'
 
 export const metadata: Metadata = {
@@ -204,7 +205,7 @@ export default function Home() {
                 <p className="text-foreground/60 font-body">Counties</p>
               </div>
               <div className="space-y-2">
-                <p className="text-4xl font-bold text-secondary">11</p>
+                <p className="text-4xl font-bold text-secondary">{servicesData.length}</p>
                 <p className="text-foreground/60 font-body">Support Services</p>
               </div>
               <div className="space-y-2">

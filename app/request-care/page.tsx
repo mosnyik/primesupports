@@ -5,6 +5,7 @@ import type { Metadata } from 'next'
 import { Header } from '@/components/header'
 import { Footer } from '@/components/footer'
 import { FormInput } from '@/components/form-input'
+import { servicesData } from '@/lib/services-data'
 import Link from 'next/link'
 import { CheckCircle, AlertCircle } from 'lucide-react'
 
@@ -129,15 +130,21 @@ const states = [
 ]
 
 const services = [
-  { value: 'personal-care', label: 'Personal Care' },
-  { value: 'medical-support', label: 'Medical Support' },
-  { value: 'cognitive-support', label: 'Cognitive Support' },
-  { value: 'companion-care', label: 'Companion Care' },
-  { value: 'night-care', label: 'Night Care' },
-  { value: 'recovery-support', label: 'Recovery Support' },
+  ...servicesData.map(s => ({ value: s.id, label: s.title })),
   { value: 'multiple', label: 'Multiple Services' },
   { value: 'other', label: 'Other' },
 ]
+
+// const services = [
+//   { value: "personal-care", label: "Personal Care" },
+//   { value: "medical-support", label: "Medical Support" },
+//   { value: "cognitive-support", label: "Cognitive Support" },
+//   { value: "companion-care", label: "Companion Care" },
+//   { value: "night-care", label: "Night Care" },
+//   { value: "recovery-support", label: "Recovery Support" },
+//   { value: "multiple", label: "Multiple Services" },
+//   { value: "other", label: "Other" },
+// ];
 
 const durations = [
   { value: 'hourly', label: 'Hourly' },

@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { Header } from '@/components/header'
 import { Footer } from '@/components/footer'
 import { TestimonialCard } from '@/components/testimonial-card'
+import { servicesData } from '@/lib/services-data'
 import Link from 'next/link'
 
 export const metadata: Metadata = {
@@ -66,7 +67,7 @@ const testimonials = [
 
 const stats = [
   { number: "98%", label: "Client Satisfaction" },
-  { number: "11", label: "Core Services" },
+  { number: String(servicesData.length), label: "Core Services" },
   { number: "24/7", label: "Professional Support" },
   { number: "5★", label: "Average Rating" },
 ];
