@@ -69,14 +69,6 @@ export function Header() {
               height={45}
               className="h-12 w-auto"
             />
-            <div className="hidden sm:block">
-              <div className="font-serif text-xl font-semibold text-primary">
-                Prime
-              </div>
-              <div className="text-xs text-secondary/70 -mt-1 font-light">
-                Supports
-              </div>
-            </div>
           </Link>
 
           {/* Desktop Navigation */}
