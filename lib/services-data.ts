@@ -1,7 +1,7 @@
 export const servicesData = [
   {
     id: "assistive-technology",
-    image: "/employment-support.jpg",
+    image: "/assistive-technology.jpg",
     title: "Assistive Technology",
     description: "Advanced technology solutions for enhanced independence",
     fullDescription:
@@ -17,7 +17,7 @@ export const servicesData = [
   },
   {
     id: "community-based-supports",
-    image: "/community-support.jpg",
+    image: "/community-based-supports.jpg",
     title: "Community Based Supports",
     description: "Comprehensive support program integrated into community life",
     fullDescription:
@@ -33,7 +33,7 @@ export const servicesData = [
   },
   {
     id: "community-inclusion",
-    image: "/community-support.jpg",
+    image: "/community-inclusion.jpg",
     title: "Community Inclusion Services",
     description: "Supporting meaningful participation in community activities",
     fullDescription:
@@ -49,7 +49,7 @@ export const servicesData = [
   },
   {
     id: "individual-supports",
-    image: "/individual-support.jpg",
+    image: "/individual-supports.jpg",
     title: "Individual Supports",
     description: "Personalized support including CCP and 15-minute services",
     fullDescription:
@@ -65,7 +65,7 @@ export const servicesData = [
   },
   {
     id: "natural-supports-training",
-    image: "/individual-support.jpg",
+    image: "/natural-supports-training.jpg",
     title: "Natural Supports Training",
     description:
       "Empowering families and communities to provide effective support",
@@ -82,7 +82,7 @@ export const servicesData = [
   },
   {
     id: "occupational-therapy",
-    image: "/individual-support.jpg",
+    image: "/occupational-therapy.jpg",
     title: "Occupational Therapy",
     description: "Professional therapy for daily living and functional skills",
     fullDescription:
@@ -98,7 +98,7 @@ export const servicesData = [
   },
   {
     id: "physical-therapy",
-    image: "/individual-support.jpg",
+    image: "/physical-therapy.jpg",
     title: "Physical Therapy",
     description: "Professional therapeutic support for mobility and strength",
     fullDescription:
@@ -130,7 +130,7 @@ export const servicesData = [
   },
   {
     id: "supported-employment-individual",
-    image: "/employment-support.jpg",
+    image: "/supported-employment-individual.jpg",
     title: "Supported Employment - Individual",
     description: "One-on-one employment support and coaching",
     fullDescription:
@@ -146,7 +146,7 @@ export const servicesData = [
   },
   {
     id: "supported-employment-group",
-    image: "/employment-support.jpg",
+    image: "/supported-employment-group.jpg",
     title: "Supported Employment - Small Group",
     description: "Collaborative employment support in small group settings",
     fullDescription:
@@ -162,7 +162,7 @@ export const servicesData = [
   },
   {
     id: "transportation",
-    image: "/transportation.jpg",
+    image: "/transportation-services.jpg",
     title: "Transportation Services",
     description:
       "Reliable transportation support for activities and appointments",
@@ -179,7 +179,7 @@ export const servicesData = [
   },
   {
     id: "consultation",
-    image: "/individual-support.jpg",
+    image: "/consultation-services.jpg",
     title: "Consultation Services",
     description:
       "Guidance for becoming a provider and developing home care agency services",
