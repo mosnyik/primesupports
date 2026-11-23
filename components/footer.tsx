@@ -82,6 +82,14 @@ export function Footer() {
               </li>
               <li>
                 <Link
+                  href="/referral"
+                  className={`transition-colors ${isActive("/referral") ? "text-secondary font-semibold" : "text-foreground/70 hover:text-secondary"}`}
+                >
+                  Refer a Client
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/contact"
                   className={`transition-colors ${isActive("/contact") ? "text-secondary font-semibold" : "text-foreground/70 hover:text-secondary"}`}
                 >

@@ -43,6 +43,7 @@ export function Header() {
     { href: "/services", label: "Services", dropdown: true },
     { href: "/testimonials", label: "Testimonials" },
     { href: "/careers", label: "Careers" },
+    { href: "/referral", label: "Refer a Client" },
     { href: "/contact", label: "Contact" },
   ];
 
@@ -72,7 +73,7 @@ export function Header() {
           </Link>
 
           {/* Desktop Navigation */}
-          <nav className="hidden md:flex items-center gap-8">
+          <nav className="hidden md:flex items-center gap-4 lg:gap-8 whitespace-nowrap">
             {navItems.map((item) =>
               item.dropdown ? (
                 <div key={item.href} className="relative group">

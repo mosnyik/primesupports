@@ -1,6 +1,8 @@
 // Email configuration and utility functions
 // Supports Resend, but can be adapted for SendGrid, Nodemailer, etc.
 
+import type { ReferralFormData } from './referral-options'
+
 export const EMAIL_CONFIG = {
   from: 'Prime Supports <noreply@primesupportsusa.com>',
   replyTo: {
@@ -52,6 +54,15 @@ export async function sendEmail({ to, subject, html, replyTo }: EmailOptions) {
   }
 
   return response.json()
+}
+
+function escapeHtml(value: string): string {
+  return value
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;')
 }
 
 // Email templates
@@ -111,6 +122,53 @@ export const emailTemplates = {
       ` : ''}
     `,
   }),
+
+  referral: (data: ReferralFormData) => {
+    const row = (label: string, value?: string) =>
+      value ? `<p><strong>${label}:</strong> ${escapeHtml(value)}</p>` : ''
+    return {
+      subject: `New Client Referral: ${data.clientName} (from ${data.referrerName})`,
+      html: `
+        <h2>New Client Referral</h2>
+
+        <h3>1. About the Referrer</h3>
+        ${row('Name', data.referrerName)}
+        ${row('Phone', data.referrerPhone)}
+        ${row('Email', data.referrerEmail)}
+        ${row('Agency', data.agencyName)}
+        ${row('Referrer is a', data.referrerType)}
+
+        <h3>2. About the Person Needing Support</h3>
+        ${row('Name', data.clientName)}
+        ${row('Age / DOB', data.clientAge)}
+        ${row('Town / City', data.clientTown)}
+        ${row('Best contact (them or guardian)', data.clientContact)}
+        ${row('County', data.county)}
+        ${row('DDD eligible', data.dddEligible)}
+        ${row('Program', data.program)}
+
+        <h3>3. Services Needed</h3>
+        ${data.services.length
+          ? `<ul>${data.services.map((s) => `<li>${escapeHtml(s)}</li>`).join('')}</ul>`
+          : '<p><em>None selected</em></p>'}
+
+        <h3>4. Support Details</h3>
+        ${row('Hours per week', data.hoursPerWeek)}
+        ${row('Desired start date', data.startDate)}
+        ${row('Preferred days/times', data.preferredSchedule)}
+        ${row('Language', data.language)}
+        ${row('DSP preference', data.dspPreference)}
+        ${data.supportNeeds
+          ? `<p><strong>Support needs:</strong><br>${escapeHtml(data.supportNeeds).replace(/\n/g, '<br>')}</p>`
+          : ''}
+
+        <h3>5. Consent</h3>
+        <p><strong>Consent to contact:</strong> ${data.consent ? 'Yes' : 'No'}</p>
+        ${row('Signature (typed)', data.signature)}
+        ${row('Date', data.signedDate)}
+      `,
+    }
+  },
 
   careerApplication: (data: {
     fullName: string
@@ -188,6 +246,20 @@ export const emailTemplates = {
         <p>Dear ${name},</p>
         <p>Thank you for submitting a care request with Prime Supports & Care. Our team will review your request and contact you within 24 hours to discuss your needs.</p>
         <p>If you need immediate assistance, please call us at <strong>516-707-0503</strong>.</p>
+        <br />
+        <p>Warm regards,</p>
+        <p><strong>Prime Supports & Care Team</strong></p>
+        <p><em>Where Support Meets Compassion</em></p>
+      `,
+    }),
+
+    referral: (name: string) => ({
+      subject: 'Your Referral Has Been Received - Prime Supports & Care',
+      html: `
+        <h2>Referral Received</h2>
+        <p>Dear ${escapeHtml(name)},</p>
+        <p>Thank you for your referral to Prime Supports & Care. We will call you within 1 business day to confirm we can help and set up a first meeting.</p>
+        <p>If you need to reach us sooner, please call <strong>516-707-0503</strong>.</p>
         <br />
         <p>Warm regards,</p>
         <p><strong>Prime Supports & Care Team</strong></p>

@@ -17,6 +17,7 @@ export const servicesData = [
   },
   {
     id: "community-based-supports",
+    programNote: "Supports Program only",
     image: "/community-based-supports.jpg",
     title: "Community Based Supports",
     description: "Comprehensive support program integrated into community life",
@@ -49,6 +50,7 @@ export const servicesData = [
   },
   {
     id: "individual-supports",
+    programNote: "CCP only",
     image: "/individual-supports.jpg",
     title: "Individual Supports",
     description: "Personalized support including CCP and 15-minute services",
