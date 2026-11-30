@@ -24,7 +24,7 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   maximumScale: 1,
-  themeColor: "#a88a6f",
+  themeColor: "#168c8c",
   colorScheme: "light",
 };
 

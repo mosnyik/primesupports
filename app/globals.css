@@ -4,26 +4,26 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  /* Premium Gold & Cream Palette - from Prime Supports Logo */
-  --background: #faf8f5;
-  --foreground: #1a1a1a;
+  /* Teal & Mint Palette (#168C8C / #DCEFEB) */
+  --background: #f3faf8;
+  --foreground: #0f2e2e;
   --card: #ffffff;
-  --card-foreground: #1a1a1a;
+  --card-foreground: #0f2e2e;
   --popover: #ffffff;
-  --popover-foreground: #1a1a1a;
-  --primary: #a88a6f;
+  --popover-foreground: #0f2e2e;
+  --primary: #168c8c;
   --primary-foreground: #ffffff;
-  --secondary: #c4a574;
+  --secondary: #127373;
   --secondary-foreground: #ffffff;
-  --muted: #e8dfd2;
-  --muted-foreground: #666666;
-  --accent: #d4af8f;
+  --muted: #dcefeb;
+  --muted-foreground: #4a6464;
+  --accent: #3fa7a1;
   --accent-foreground: #ffffff;
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.577 0.245 27.325);
-  --border: #e0d5c7;
-  --input: #faf8f5;
-  --ring: #c4a574;
+  --border: #c4e2dc;
+  --input: #f3faf8;
+  --ring: #168c8c;
   --chart-1: oklch(0.646 0.222 41.116);
   --chart-2: oklch(0.6 0.118 184.704);
   --chart-3: oklch(0.398 0.07 227.392);
