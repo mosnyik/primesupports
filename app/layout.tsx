@@ -25,7 +25,7 @@ export const viewport: Viewport = {
   initialScale: 1,
   maximumScale: 1,
   themeColor: "#a88a6f",
-  colorScheme: "light dark",
+  colorScheme: "light",
 };
 
 export const metadata: Metadata = {
@@ -95,7 +95,7 @@ export default function RootLayout({
         <OrganizationSchema />
       </head>
       <body className="font-sans antialiased">
-        <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
+        <ThemeProvider attribute="class" forcedTheme="light" enableSystem={false}>
           {children}
           <CallButton variant="floating" />
         </ThemeProvider>

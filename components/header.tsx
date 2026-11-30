@@ -7,7 +7,6 @@ import { usePathname } from "next/navigation";
 import { Menu, X, ChevronDown } from "lucide-react";
 import { CallButton } from "./call-button";
 import { servicesData } from "@/lib/services-data";
-import { ThemeToggle } from "./theme-toggle";
 
 export function Header() {
   const [isOpen, setIsOpen] = useState(false);
@@ -135,7 +134,6 @@ export function Header() {
             )}
 
             <div className="pl-4 border-l border-secondary/20 flex items-center gap-2">
-              <ThemeToggle />
               <CallButton variant="header" />
             </div>
             <Link
@@ -205,9 +203,8 @@ export function Header() {
                   </Link>
                 ),
               )}
-              {/* Mobile Theme Toggle and Request Care */}
+              {/* Mobile Request Care */}
               <div className="flex items-center gap-3 pt-3 border-t border-secondary/10">
-                <ThemeToggle />
                 <Link
                   href="/request-care"
                   className="flex-1 px-6 py-2 bg-secondary text-white rounded-lg hover:bg-primary font-body text-center transition-all duration-200"
