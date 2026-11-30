@@ -54,7 +54,7 @@ export function Header() {
   };
 
   return (
-    <header className="sticky top-0 z-50 bg-secondary/15 backdrop-blur-md border-b border-secondary/10 premium-shadow">
+    <header className="sticky top-0 z-50 bg-background/90 backdrop-blur-md border-b border-border">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
           {/* Logo */}
@@ -138,7 +138,7 @@ export function Header() {
             </div>
             <Link
               href="/request-care"
-              className="px-6 py-2 bg-secondary text-white rounded-lg hover:bg-primary font-body text-sm transition-all duration-200 shadow-md hover:shadow-lg"
+              className="px-6 py-2 bg-secondary text-white rounded-full hover:bg-primary font-body text-sm transition-all duration-200 shadow-md hover:shadow-lg"
             >
               Request Care
             </Link>
@@ -207,7 +207,7 @@ export function Header() {
               <div className="flex items-center gap-3 pt-3 border-t border-secondary/10">
                 <Link
                   href="/request-care"
-                  className="flex-1 px-6 py-2 bg-secondary text-white rounded-lg hover:bg-primary font-body text-center transition-all duration-200"
+                  className="flex-1 px-6 py-2 bg-secondary text-white rounded-full hover:bg-primary font-body text-center transition-all duration-200"
                   onClick={() => setIsOpen(false)}
                 >
                   Request Care

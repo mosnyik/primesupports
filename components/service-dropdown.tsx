@@ -39,7 +39,7 @@ export function ServiceDropdown({ services, currentServiceId }: ServiceDropdownP
     <div ref={dropdownRef} className="relative inline-block w-full md:w-auto">
       <button
         onClick={() => setIsOpen(!isOpen)}
-        className="w-full md:w-64 px-4 py-3 bg-secondary/15 border border-secondary/20 rounded-lg font-body text-sm flex items-center justify-between hover:border-secondary transition-colors"
+        className="w-full md:w-64 px-4 py-3 bg-card shadow-sm border border-secondary/20 rounded-lg font-body text-sm flex items-center justify-between hover:border-secondary transition-colors"
       >
         <span className={currentService ? 'text-foreground' : 'text-foreground/50'}>
           {currentService ? currentService.title : 'Select a service...'}

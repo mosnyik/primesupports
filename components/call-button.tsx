@@ -77,7 +77,7 @@ export function CallButton({
       <div className="flex flex-col sm:flex-row gap-3">
         <a
           href={`tel:${primaryPhone}`}
-          className="flex items-center justify-center gap-2 px-6 py-3 bg-secondary text-white rounded-lg font-semibold font-body hover:bg-primary transition-colors duration-200"
+          className="flex items-center justify-center gap-2 px-6 py-3 bg-secondary text-white rounded-full font-semibold font-body hover:bg-primary transition-colors duration-200"
         >
           <Phone className="w-5 h-5" />
           {showLabel && 'Call Now'}
@@ -85,7 +85,7 @@ export function CallButton({
         {/* {secondaryPhone && (
           <a
             href={`tel:${secondaryPhone}`}
-            className="flex items-center justify-center gap-2 px-6 py-3 bg-secondary/10 text-secondary rounded-lg font-semibold font-body hover:bg-secondary/20 transition-colors duration-200"
+            className="flex items-center justify-center gap-2 px-6 py-3 bg-secondary/10 text-secondary rounded-full font-semibold font-body hover:bg-secondary/20 transition-colors duration-200"
           >
             <Phone className="w-5 h-5" />
             {showLabel && 'Alternative'}

@@ -10,7 +10,7 @@ export function TestimonialCard({
   location,
 }: TestimonialCardProps) {
   return (
-    <div className="relative bg-secondary/15  rounded-2xl border border-secondary/10 p-8 shadow-md hover:shadow-lg transition-all duration-300 premium-hover">
+    <div className="relative bg-card shadow-sm rounded-2xl border border-border p-8 shadow-md hover:shadow-lg transition-all duration-300 premium-hover">
       {/* Quotation mark */}
       <div className="text-5xl text-secondary/10 font-serif mb-4">"</div>
 

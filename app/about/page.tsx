@@ -163,7 +163,7 @@ export default function About() {
             {values.map((value, idx) => (
               <div
                 key={idx}
-                className="rounded-2xl border border-secondary/10 bg-secondary/15 p-8 hover:shadow-lg transition-all duration-300"
+                className="rounded-2xl border border-border bg-card shadow-sm p-8 hover:shadow-lg transition-all duration-300"
               >
                 <h3 className="font-serif text-2xl font-semibold text-primary mb-3">
                   {value.title}
@@ -226,7 +226,7 @@ export default function About() {
 
           <Link
             href="/request-care"
-            className="inline-block px-8 py-3 bg-secondary text-white rounded-lg hover:bg-primary transition-all duration-300 font-body font-medium shadow-lg hover:shadow-xl"
+            className="inline-block px-8 py-3 bg-secondary text-white rounded-full hover:bg-primary transition-all duration-300 font-body font-medium shadow-lg hover:shadow-xl"
           >
             Request Care Today
           </Link>

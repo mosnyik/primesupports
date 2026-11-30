@@ -135,13 +135,13 @@ export default function Testimonials() {
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
                 href="/request-care"
-                className="px-8 py-3 bg-secondary text-white rounded-lg hover:bg-primary transition-all duration-300 font-body font-medium shadow-lg hover:shadow-xl"
+                className="px-8 py-3 bg-secondary text-white rounded-full hover:bg-primary transition-all duration-300 font-body font-medium shadow-lg hover:shadow-xl"
               >
                 Request Care
               </Link>
               <Link
                 href="/about"
-                className="px-8 py-3 border-2 border-secondary text-secondary hover:bg-secondary hover:text-white rounded-lg transition-all duration-300 font-body font-medium"
+                className="px-8 py-3 border-2 border-secondary text-secondary hover:bg-secondary hover:text-white rounded-full transition-all duration-300 font-body font-medium"
               >
                 Learn More About Us
               </Link>
@@ -250,7 +250,7 @@ export default function Testimonials() {
 
           <Link
             href="mailto:contact@primesupportsusa.com"
-            className="inline-block px-8 py-3 bg-secondary text-white rounded-lg hover:bg-primary transition-all duration-300 font-body font-medium shadow-lg hover:shadow-xl"
+            className="inline-block px-8 py-3 bg-secondary text-white rounded-full hover:bg-primary transition-all duration-300 font-body font-medium shadow-lg hover:shadow-xl"
           >
             Share Your Testimonial
           </Link>

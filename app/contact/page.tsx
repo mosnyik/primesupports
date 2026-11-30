@@ -128,7 +128,7 @@ export default function Contact() {
       <section className="relative py-20 sm:py-28 bg-primary/2">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
-            <div className="rounded-2xl border border-secondary/10 bg-secondary/15  p-8 text-center hover:shadow-lg transition-all duration-300">
+            <div className="rounded-2xl border border-border bg-card shadow-sm p-8 text-center hover:shadow-lg transition-all duration-300">
               <Phone className="w-12 h-12 text-secondary mx-auto mb-4" />
               <h3 className="font-serif text-xl font-semibold text-primary mb-3">
                 Call Us
@@ -152,7 +152,7 @@ export default function Contact() {
               </div>
             </div>
 
-            <div className="rounded-2xl border border-secondary/10 bg-secondary/15  p-8 text-center hover:shadow-lg transition-all duration-300">
+            <div className="rounded-2xl border border-border bg-card shadow-sm p-8 text-center hover:shadow-lg transition-all duration-300">
               <Mail className="w-12 h-12 text-secondary mx-auto mb-4" />
               <h3 className="font-serif text-xl font-semibold text-primary mb-3">
                 Email Us
@@ -168,7 +168,7 @@ export default function Contact() {
               </a>
             </div>
 
-            <div className="rounded-2xl border border-secondary/10 bg-secondary/15  p-8 text-center hover:shadow-lg transition-all duration-300">
+            <div className="rounded-2xl border border-border bg-card shadow-sm p-8 text-center hover:shadow-lg transition-all duration-300">
               <MapPin className="w-12 h-12 text-secondary mx-auto mb-4" />
               <h3 className="font-serif text-xl font-semibold text-primary mb-3">
                 Service Area
@@ -179,7 +179,7 @@ export default function Contact() {
               <p className="text-secondary font-semibold">Watchung, NJ</p>
             </div>
 
-            <div className="rounded-2xl border border-secondary/10 bg-secondary/15  p-8 text-center hover:shadow-lg transition-all duration-300">
+            <div className="rounded-2xl border border-border bg-card shadow-sm p-8 text-center hover:shadow-lg transition-all duration-300">
               <Clock className="w-12 h-12 text-secondary mx-auto mb-4" />
               <h3 className="font-serif text-xl font-semibold text-primary mb-3">
                 Serving
@@ -294,7 +294,7 @@ export default function Contact() {
                   <button
                     type="submit"
                     disabled={loading}
-                    className="w-full px-8 py-3 bg-secondary text-white rounded-lg hover:bg-primary transition-all duration-300 font-body font-medium shadow-lg hover:shadow-xl disabled:opacity-50 disabled:cursor-not-allowed"
+                    className="w-full px-8 py-3 bg-secondary text-white rounded-full hover:bg-primary transition-all duration-300 font-body font-medium shadow-lg hover:shadow-xl disabled:opacity-50 disabled:cursor-not-allowed"
                   >
                     {loading ? "Sending..." : "Send Message"}
                   </button>
@@ -401,7 +401,7 @@ export default function Contact() {
             ].map((faq, idx) => (
               <div
                 key={idx}
-                className="rounded-xl border border-secondary/10 bg-secondary/15 p-6 hover:shadow-md transition-all duration-300"
+                className="rounded-xl border border-border bg-card shadow-sm p-6 hover:shadow-md transition-all duration-300"
               >
                 <h4 className="font-serif text-lg font-semibold text-primary mb-3">
                   {faq.q}

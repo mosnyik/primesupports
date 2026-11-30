@@ -233,7 +233,7 @@ export default function Careers() {
             {benefits.map((benefit, idx) => (
               <div
                 key={idx}
-                className="rounded-2xl border border-secondary/10 bg-secondary/15  p-8 hover:shadow-lg transition-all duration-300"
+                className="rounded-2xl border border-border bg-card shadow-sm p-8 hover:shadow-lg transition-all duration-300"
               >
                 <h3 className="font-serif text-xl font-semibold text-primary mb-3">
                   {benefit.title}
@@ -302,7 +302,7 @@ export default function Careers() {
             {positions.map((position, idx) => (
               <div
                 key={idx}
-                className="rounded-2xl border border-secondary/10 bg-secondary/15  p-8 hover:shadow-lg transition-all duration-300 hover:-translate-y-1"
+                className="rounded-2xl border border-border bg-card shadow-sm p-8 hover:shadow-lg transition-all duration-300 hover:-translate-y-1"
               >
                 <div className="grid sm:grid-cols-3 gap-4 mb-4">
                   <div>
@@ -338,7 +338,7 @@ export default function Careers() {
 
                 <Link
                   href={`mailto:careers@primesupportsusa.com?subject=Application for ${position.title}`}
-                  className="inline-block px-6 py-2 bg-secondary text-white rounded-lg hover:bg-primary transition-all duration-300 font-body font-medium text-sm"
+                  className="inline-block px-6 py-2 bg-secondary text-white rounded-full hover:bg-primary transition-all duration-300 font-body font-medium text-sm"
                 >
                   Apply Now
                 </Link>
@@ -353,7 +353,7 @@ export default function Careers() {
             </p>
             <Link
               href="mailto:careers@primesupportsusa.com"
-              className="inline-block px-6 py-2 border-2 border-secondary text-secondary hover:bg-secondary hover:text-white rounded-lg transition-all duration-300 font-body font-medium"
+              className="inline-block px-6 py-2 border-2 border-secondary text-secondary hover:bg-secondary hover:text-white rounded-full transition-all duration-300 font-body font-medium"
             >
               Submit Your Resume
             </Link>
@@ -397,7 +397,7 @@ export default function Careers() {
               },
             ].map((item, idx) => (
               <div key={idx} className="relative">
-                <div className="rounded-2xl border-2 border-secondary bg-secondary/15  p-6 text-center">
+                <div className="rounded-2xl border-2 border-secondary bg-card shadow-sm p-6 text-center">
                   <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-secondary text-white font-serif font-bold mb-4">
                     {item.step}
                   </div>
@@ -431,7 +431,7 @@ export default function Careers() {
 
           <Link
             href="mailto:careers@primesupportsusa.com"
-            className="inline-block px-8 py-3 bg-secondary text-white rounded-lg hover:bg-primary transition-all duration-300 font-body font-medium shadow-lg hover:shadow-xl"
+            className="inline-block px-8 py-3 bg-secondary text-white rounded-full hover:bg-primary transition-all duration-300 font-body font-medium shadow-lg hover:shadow-xl"
           >
             Apply Now
           </Link>

@@ -47,11 +47,11 @@ export function FeaturesSection() {
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
           <h2 className="font-serif text-4xl sm:text-5xl font-bold text-primary mb-4">
-            Why Choose Prime Supports
+            Why Families Choose Us
           </h2>
           <p className="subtitle-text text-lg">
-            We combine professional excellence with genuine compassion to
-            deliver healthcare support that makes a real difference.
+            We treat the people we support the way we would want our own loved ones treated:
+            with patience, warmth, and real respect.
           </p>
         </div>
 
@@ -59,9 +59,9 @@ export function FeaturesSection() {
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {features.map((feature, idx) => (
             <div key={idx} className="group relative">
-              <div className="rounded-xl border border-secondary/10 bg-secondary/15 p-8 transition-all duration-300 hover:border-secondary/30 hover:shadow-lg">
+              <div className="h-full rounded-3xl border border-border bg-card shadow-sm p-8 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
                 {/* Icon */}
-                <div className="inline-flex p-3 rounded-lg bg-secondary/10 text-secondary mb-6 group-hover:bg-secondary/20 transition-colors">
+                <div className={`inline-flex p-4 rounded-full mb-6 transition-colors ${idx % 2 === 0 ? "bg-muted text-primary" : "bg-accent/15 text-[#a4482c]"}`}>
                   {feature.icon}
                 </div>
 
