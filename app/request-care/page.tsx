@@ -7,7 +7,7 @@ import { Footer } from '@/components/footer'
 import { FormInput } from '@/components/form-input'
 import { servicesData } from '@/lib/services-data'
 import Link from 'next/link'
-import { CheckCircle, AlertCircle } from 'lucide-react'
+import { CheckCircle, AlertCircle, Phone, Mail, Clock } from 'lucide-react'
 
 // Note: Metadata exports don't work in client components, but we'll keep the structure for reference
 const metadata = {
@@ -489,7 +489,7 @@ export default function RequestCare() {
           <div className="mt-12 p-8 rounded-2xl bg-primary/2 border border-secondary/10">
             <div className="grid md:grid-cols-3 gap-8">
               <div>
-                <div className="text-3xl mb-3">📞</div>
+                <div className="mb-3 flex h-14 w-14 items-center justify-center rounded-full bg-muted text-primary"><Phone className="w-6 h-6" aria-hidden /></div>
                 <h4 className="font-serif font-semibold text-primary mb-2">
                   Call Us
                 </h4>
@@ -503,7 +503,7 @@ export default function RequestCare() {
                 </p>
               </div>
               <div>
-                <div className="text-3xl mb-3">📧</div>
+                <div className="mb-3 flex h-14 w-14 items-center justify-center rounded-full bg-accent/15 text-[#a4482c]"><Mail className="w-6 h-6" aria-hidden /></div>
                 <h4 className="font-serif font-semibold text-primary mb-2">
                   Email Us
                 </h4>
@@ -517,7 +517,7 @@ export default function RequestCare() {
                 </p>
               </div>
               <div>
-                <div className="text-3xl mb-3">🕐</div>
+                <div className="mb-3 flex h-14 w-14 items-center justify-center rounded-full bg-muted text-primary"><Clock className="w-6 h-6" aria-hidden /></div>
                 <h4 className="font-serif font-semibold text-primary mb-2">
                   Available 24/7
                 </h4>

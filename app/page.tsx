@@ -1,3 +1,4 @@
+import { Heart, HeartHandshake, ArrowRight, Phone } from 'lucide-react'
 import type { Metadata } from 'next'
 import { Header } from '@/components/header'
 import { HeroSection } from '@/components/hero-section'
@@ -101,7 +102,7 @@ export default function Home() {
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           <div>
             <div className="inline-flex items-center gap-2 mb-6 px-4 py-2 rounded-full bg-accent/15 text-[#a4482c]">
-              <span aria-hidden>♥</span>
+              <Heart className="w-4 h-4 fill-current" aria-hidden />
               <span className="font-body text-sm font-semibold">Where Support Meets Compassion</span>
             </div>
             <h1 className="font-serif text-5xl sm:text-6xl lg:text-7xl font-bold text-foreground mb-6 leading-[1.05] text-balance">
@@ -145,7 +146,7 @@ export default function Home() {
               />
             </div>
             <div className="absolute -bottom-6 left-4 sm:-left-6 bg-white rounded-2xl shadow-xl px-5 py-4 flex items-center gap-3 max-w-[16rem]">
-              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-accent/20 text-xl" aria-hidden>🤝</span>
+              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-accent/20 text-[#a4482c]" aria-hidden><HeartHandshake className="w-5 h-5" /></span>
               <p className="font-body text-sm text-foreground/80 leading-snug">
                 <span className="block font-semibold text-foreground">Dignity &amp; respect</span>
                 in every visit, every day
@@ -207,7 +208,7 @@ export default function Home() {
               className="inline-flex items-center px-8 py-3 border-2 border-secondary text-secondary hover:bg-secondary hover:text-white rounded-full transition-all duration-300 font-body font-medium"
             >
               View All Services
-              <span className="ml-2">→</span>
+              <ArrowRight className="ml-2 w-4 h-4" aria-hidden />
             </Link>
           </div>
         </div>
@@ -246,7 +247,7 @@ export default function Home() {
                 className="inline-flex items-center px-8 py-3 bg-white border-2 border-primary/20 text-secondary hover:border-primary rounded-full transition-all duration-300 font-body font-medium"
               >
                 Read Family Stories
-                <span className="ml-2">→</span>
+                <ArrowRight className="ml-2 w-4 h-4" aria-hidden />
               </Link>
             </div>
         </div>
@@ -286,7 +287,7 @@ export default function Home() {
 
           <div className="mt-12 pt-8 border-t border-secondary/10">
             <p className="text-sm text-foreground/60 font-body">
-              📞 516-707-0503 • Serving Somerset, Union, Essex & Middlesex Counties
+              <Phone className="inline w-4 h-4 mr-1 -mt-0.5 text-primary" aria-hidden /> 516-707-0503 • Serving Somerset, Union, Essex & Middlesex Counties
             </p>
           </div>
         </div>

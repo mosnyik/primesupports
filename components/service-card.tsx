@@ -1,3 +1,4 @@
+import { ArrowRight } from 'lucide-react'
 import Image from 'next/image'
 import Link from 'next/link'
 
@@ -85,7 +86,7 @@ export function ServiceCard({
         >
           Learn More
           <span className="ml-2 transition-transform group-hover/link:translate-x-1">
-            →
+            <ArrowRight className="w-4 h-4" aria-hidden />
           </span>
         </Link>
       </div>

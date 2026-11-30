@@ -7,7 +7,7 @@ import { Footer } from '@/components/footer'
 import { FormInput } from '@/components/form-input'
 import { CallButton } from '@/components/call-button'
 import Link from 'next/link'
-import { CheckCircle, AlertCircle, Phone, Mail, MapPin, Clock } from 'lucide-react'
+import { CheckCircle, AlertCircle, Phone, Mail, MapPin, Clock, ArrowRight } from 'lucide-react'
 
 const metadata = {
   title: 'Contact Prime Supports & Care | Watchung, NJ',
@@ -336,21 +336,21 @@ export default function Contact() {
                   <div className="space-y-3">
                     <Link
                       href="/services"
-                      className="block text-secondary hover:text-primary transition-colors font-body text-sm font-medium"
+                      className="flex items-center gap-2 text-secondary hover:text-primary transition-colors font-body text-sm font-medium"
                     >
-                      → Explore Our Services
+                      <ArrowRight className="w-4 h-4" aria-hidden /> Explore Our Services
                     </Link>
                     <Link
                       href="/request-care"
-                      className="block text-secondary hover:text-primary transition-colors font-body text-sm font-medium"
+                      className="flex items-center gap-2 text-secondary hover:text-primary transition-colors font-body text-sm font-medium"
                     >
-                      → Request Care
+                      <ArrowRight className="w-4 h-4" aria-hidden /> Request Care
                     </Link>
                     <Link
                       href="/careers"
-                      className="block text-secondary hover:text-primary transition-colors font-body text-sm font-medium"
+                      className="flex items-center gap-2 text-secondary hover:text-primary transition-colors font-body text-sm font-medium"
                     >
-                      → View Career Opportunities
+                      <ArrowRight className="w-4 h-4" aria-hidden /> View Career Opportunities
                     </Link>
                   </div>
                 </div>

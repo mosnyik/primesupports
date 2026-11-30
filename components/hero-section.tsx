@@ -1,3 +1,4 @@
+import { Heart } from 'lucide-react'
 import Link from 'next/link'
 
 export function HeroSection() {
@@ -62,7 +63,7 @@ export function HeroSection() {
               <div className="absolute inset-0 flex items-center justify-center">
                 <div className="space-y-4">
                   <div className="h-32 w-32 rounded-full bg-secondary/10 backdrop-blur-sm flex items-center justify-center">
-                    <div className="text-6xl">💙</div>
+                    <Heart className="w-14 h-14 text-primary" strokeWidth={1.5} aria-hidden />
                   </div>
                   <p className="text-center text-primary font-serif text-lg font-medium">
                     Premium Care, Every Time

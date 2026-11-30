@@ -1,3 +1,4 @@
+import { ArrowLeft, ArrowRight, Check } from 'lucide-react'
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import { Header } from '@/components/header'
@@ -48,7 +49,7 @@ export default async function ServiceDetail({ params }: { params: { id: string }
           <h1 className="font-serif text-4xl font-bold text-primary mb-4">Service Not Found</h1>
           <p className="text-foreground/70 mb-8">The service you are looking for does not exist.</p>
           <Link href="/services" className="text-secondary hover:text-primary font-semibold">
-            ← Back to Services
+            <ArrowLeft className="w-4 h-4" aria-hidden /> Back to Services
           </Link>
         </div>
         <Footer />
@@ -131,7 +132,7 @@ export default async function ServiceDetail({ params }: { params: { id: string }
               <div key={idx} className="flex items-start gap-4 p-6 rounded-xl border border-border bg-card shadow-sm hover:shadow-md transition-all duration-300">
                 <div className="shrink-0 mt-1">
                   <div className="w-8 h-8 rounded-full bg-secondary/10 flex items-center justify-center shrink-0">
-                    <span className="text-secondary font-bold text-sm">✓</span>
+                    <Check className="w-4 h-4 text-secondary" strokeWidth={3} aria-hidden />
                   </div>
                 </div>
                 <p className="text-foreground/80 font-body">{benefit}</p>
@@ -261,7 +262,7 @@ export default async function ServiceDetail({ params }: { params: { id: string }
                   href={`/services/${prevService.id}`}
                   className="group p-8 rounded-2xl border border-border hover:border-secondary/30 hover:shadow-lg transition-all duration-300 bg-card"
                 >
-                  <span className="text-secondary font-body text-sm">← Previous Service</span>
+                  <span className="inline-flex items-center gap-1 text-secondary font-body text-sm"><ArrowLeft className="w-4 h-4" aria-hidden /> Previous Service</span>
                   <h3 className="font-serif text-2xl font-bold text-primary group-hover:text-secondary transition-colors mt-2">
                     {prevService.title}
                   </h3>
@@ -272,7 +273,7 @@ export default async function ServiceDetail({ params }: { params: { id: string }
                   href={`/services/${nextService.id}`}
                   className="group p-8 rounded-2xl border border-border hover:border-secondary/30 hover:shadow-lg transition-all duration-300 bg-card shadow-sm md:ml-auto"
                 >
-                  <span className="text-secondary font-body text-sm">Next Service →</span>
+                  <span className="inline-flex items-center gap-1 text-secondary font-body text-sm">Next Service <ArrowRight className="w-4 h-4" aria-hidden /></span>
                   <h3 className="font-serif text-2xl font-bold text-primary group-hover:text-secondary transition-colors mt-2">
                     {nextService.title}
                   </h3>

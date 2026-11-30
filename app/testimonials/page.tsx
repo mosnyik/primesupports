@@ -1,3 +1,4 @@
+import { Check, Heart } from 'lucide-react'
 import type { Metadata } from 'next'
 import { Header } from '@/components/header'
 import { Footer } from '@/components/footer'
@@ -69,7 +70,7 @@ const stats = [
   { number: "98%", label: "Client Satisfaction" },
   { number: String(servicesData.length), label: "Core Services" },
   { number: "24/7", label: "Professional Support" },
-  { number: "5★", label: "Average Rating" },
+  { number: "5.0", label: "Average Star Rating" },
 ];
 
 export default function Testimonials() {
@@ -161,7 +162,7 @@ export default function Testimonials() {
 
               <div className="space-y-6">
                 <div className="flex gap-4">
-                  <div className="text-3xl shrink-0">✓</div>
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-muted text-primary"><Check className="w-5 h-5" strokeWidth={3} aria-hidden /></div>
                   <div>
                     <h4 className="font-serif text-xl font-semibold text-primary mb-2">
                       Professional Excellence
@@ -173,7 +174,7 @@ export default function Testimonials() {
                 </div>
 
                 <div className="flex gap-4">
-                  <div className="text-3xl shrink-0">✓</div>
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-muted text-primary"><Check className="w-5 h-5" strokeWidth={3} aria-hidden /></div>
                   <div>
                     <h4 className="font-serif text-xl font-semibold text-primary mb-2">
                       Genuine Compassion
@@ -185,7 +186,7 @@ export default function Testimonials() {
                 </div>
 
                 <div className="flex gap-4">
-                  <div className="text-3xl shrink-0">✓</div>
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-muted text-primary"><Check className="w-5 h-5" strokeWidth={3} aria-hidden /></div>
                   <div>
                     <h4 className="font-serif text-xl font-semibold text-primary mb-2">
                       Reliability You Can Count On
@@ -197,7 +198,7 @@ export default function Testimonials() {
                 </div>
 
                 <div className="flex gap-4">
-                  <div className="text-3xl shrink-0">✓</div>
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-muted text-primary"><Check className="w-5 h-5" strokeWidth={3} aria-hidden /></div>
                   <div>
                     <h4 className="font-serif text-xl font-semibold text-primary mb-2">
                       Personalized Attention
@@ -209,7 +210,7 @@ export default function Testimonials() {
                 </div>
 
                 <div className="flex gap-4">
-                  <div className="text-3xl shrink-0">✓</div>
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-muted text-primary"><Check className="w-5 h-5" strokeWidth={3} aria-hidden /></div>
                   <div>
                     <h4 className="font-serif text-xl font-semibold text-primary mb-2">
                       Complete Peace of Mind
@@ -226,7 +227,7 @@ export default function Testimonials() {
               <div className="absolute inset-0 bg-linear-to-br from-secondary/20 to-accent/20"></div>
               <div className="absolute inset-0 flex items-center justify-center">
                 <div className="text-center space-y-4">
-                  <div className="text-8xl">💝</div>
+                  <div className="mx-auto flex h-28 w-28 items-center justify-center rounded-full bg-white/70 text-[#a4482c] shadow-sm"><Heart className="w-14 h-14" strokeWidth={1.5} aria-hidden /></div>
                   <p className="font-serif text-primary/50 font-light text-lg">
                     Premium Care, Premium Results
                   </p>
