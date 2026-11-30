@@ -109,7 +109,7 @@ export default async function ServiceDetail({ params }: { params: { id: string }
                     src={service.image}
                     alt={service.title}
                     fill
-                    className="object-cover"
+                    className="object-cover object-[50%_25%]"
                   />
                   <div className="absolute inset-0 bg-linear-to-t from-black/30 via-transparent to-transparent"></div>
                 </>

@@ -269,7 +269,7 @@ export default function Careers() {
 
             <div className="relative h-80 rounded-3xl premium-shadow overflow-hidden">
               <Image
-                src="/employment-support.jpg"
+                src="/photos/careers-team.jpg"
                 alt="Build Your Career"
                 fill
                 className="object-cover"

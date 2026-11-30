@@ -25,7 +25,7 @@ export const metadata: Metadata = {
 export default function Home() {
   const services = [
     {
-      image: '/community-support.jpg',
+      image: '/photos/community-based-supports-face.jpg',
       title: 'Community Based Supports',
       description: 'Community outings, social skills, safety training, transportation support, and independence building.',
       benefits: ['Community outings', 'Social skills', 'Transportation support'],
@@ -33,35 +33,35 @@ export default function Home() {
       featured: true,
     },
     {
-      image: '/individual-support.jpg',
+      image: '/photos/individual-supports.jpg',
       title: 'Individual Supports',
       description: 'Personal care, home skills, healthy routines, cooking & nutrition, and medication reminders.',
       benefits: ['Personal care', 'Home skills', 'Healthy routines'],
       href: '/services#individual-supports',
     },
     {
-      image: '/respite-care.jpg',
+      image: '/photos/respite-care.jpg',
       title: 'Respite Care',
       description: 'Relief for caregivers with safe supervision and fun, structured activities.',
       benefits: ['Caregiver relief', 'Safe supervision', 'Structured activities'],
       href: '/services#respite',
     },
     {
-      image: '/employment-support.jpg',
+      image: '/photos/career-planning.jpg',
       title: 'Career Planning',
       description: 'Discover strengths, job readiness training, resume & interview preparation.',
       benefits: ['Strengths discovery', 'Job readiness', 'Interview prep'],
       href: '/services#supported-employment-individual',
     },
     {
-      image: '/employment-support.jpg',
+      image: '/photos/prevocational-skills.jpg',
       title: 'Prevocational Skills',
       description: 'Workplace habits, time & task management, and professional communication.',
       benefits: ['Workplace habits', 'Task management', 'Communication'],
       href: '/services#supported-employment-group',
     },
     {
-      image: '/transportation.jpg',
+      image: '/photos/transportation.jpg',
       title: 'Transportation Services',
       description: 'Reliable transportation for activities, appointments, and employment.',
       benefits: ['Flexible scheduling', 'Community access', 'Appointment support'],
@@ -136,7 +136,7 @@ export default function Home() {
             <div className="absolute -inset-4 bg-muted rounded-[2.5rem] rotate-2" aria-hidden></div>
             <div className="relative aspect-[4/5] sm:aspect-[5/4] lg:aspect-[4/5] rounded-[2rem] overflow-hidden shadow-2xl">
               <Image
-                src="/community-support.jpg"
+                src="/photos/hero-family.jpg"
                 alt="A young woman with Down syndrome sharing a happy moment with her mother"
                 fill
                 priority
