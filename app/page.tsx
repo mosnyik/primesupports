@@ -137,7 +137,7 @@ export default function Home() {
             <div className="relative aspect-[4/5] sm:aspect-[5/4] lg:aspect-[4/5] rounded-[2rem] overflow-hidden shadow-2xl">
               <Image
                 src="/community-support.jpg"
-                alt="Prime Supports caregivers and the people they support joining hands"
+                alt="A young woman with Down syndrome sharing a happy moment with her mother"
                 fill
                 priority
                 sizes="(min-width: 1024px) 50vw, 100vw"
