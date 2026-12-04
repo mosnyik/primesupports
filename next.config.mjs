@@ -54,14 +54,8 @@ const nextConfig = {
   // Compression
   compress: true,
 
-  // SWC minify
-  swcMinify: true,
-
   // Generate ETags
   generateEtags: true,
-
-  // Powering down optimizeFonts - using Google Fonts instead
-  optimizeFonts: false,
 }
 
 export default nextConfig
