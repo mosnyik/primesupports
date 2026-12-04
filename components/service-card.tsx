@@ -1,3 +1,4 @@
+import { ArrowRight } from 'lucide-react'
 import Image from 'next/image'
 import Link from 'next/link'
 
@@ -25,7 +26,7 @@ export function ServiceCard({
       className={`relative group rounded-2xl transition-all duration-300 overflow-hidden ${
         featured
           ? "bg-linear-to-br from-secondary/5 to-accent/5 border-2 border-secondary shadow-xl hover:shadow-2xl scale-100 hover:scale-105"
-          : "bg-secondary/15 border border-secondary/10 shadow-md hover:shadow-lg premium-hover"
+          : "bg-card shadow-sm border border-border shadow-md hover:shadow-lg premium-hover"
       } ${image ? "flex flex-col" : "p-8"}`}
     >
       {featured && (
@@ -41,7 +42,7 @@ export function ServiceCard({
             src={image}
             alt={title}
             fill
-            className="object-cover group-hover:scale-105 transition-transform duration-300"
+            className="object-cover object-[50%_25%] group-hover:scale-105 transition-transform duration-300"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
         </div>
@@ -85,7 +86,7 @@ export function ServiceCard({
         >
           Learn More
           <span className="ml-2 transition-transform group-hover/link:translate-x-1">
-            →
+            <ArrowRight className="w-4 h-4" aria-hidden />
           </span>
         </Link>
       </div>

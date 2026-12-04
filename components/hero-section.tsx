@@ -1,3 +1,4 @@
+import { Heart } from 'lucide-react'
 import Link from 'next/link'
 
 export function HeroSection() {
@@ -26,13 +27,13 @@ export function HeroSection() {
             <div className="flex flex-col sm:flex-row gap-4 pt-4">
               <Link
                 href="/request-care"
-                className="px-8 py-3 bg-secondary text-white rounded-lg hover:bg-primary transition-all duration-300 font-body font-medium shadow-lg hover:shadow-xl hover:scale-105 text-center"
+                className="px-8 py-3 bg-secondary text-white rounded-full hover:bg-primary transition-all duration-300 font-body font-medium shadow-lg hover:shadow-xl hover:scale-105 text-center"
               >
                 Request Care Today
               </Link>
               <Link
                 href="/services"
-                className="px-8 py-3 border-2 border-secondary text-secondary hover:bg-secondary hover:text-white rounded-lg transition-all duration-300 font-body font-medium text-center"
+                className="px-8 py-3 border-2 border-secondary text-secondary hover:bg-secondary hover:text-white rounded-full transition-all duration-300 font-body font-medium text-center"
               >
                 Explore Services
               </Link>
@@ -62,7 +63,7 @@ export function HeroSection() {
               <div className="absolute inset-0 flex items-center justify-center">
                 <div className="space-y-4">
                   <div className="h-32 w-32 rounded-full bg-secondary/10 backdrop-blur-sm flex items-center justify-center">
-                    <div className="text-6xl">💙</div>
+                    <Heart className="w-14 h-14 text-primary" strokeWidth={1.5} aria-hidden />
                   </div>
                   <p className="text-center text-primary font-serif text-lg font-medium">
                     Premium Care, Every Time

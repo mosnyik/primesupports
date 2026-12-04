@@ -1,3 +1,4 @@
+import { ArrowLeft, ArrowRight, Check } from 'lucide-react'
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import { Header } from '@/components/header'
@@ -48,7 +49,7 @@ export default async function ServiceDetail({ params }: { params: { id: string }
           <h1 className="font-serif text-4xl font-bold text-primary mb-4">Service Not Found</h1>
           <p className="text-foreground/70 mb-8">The service you are looking for does not exist.</p>
           <Link href="/services" className="text-secondary hover:text-primary font-semibold">
-            ← Back to Services
+            <ArrowLeft className="w-4 h-4" aria-hidden /> Back to Services
           </Link>
         </div>
         <Footer />
@@ -96,7 +97,7 @@ export default async function ServiceDetail({ params }: { params: { id: string }
               </p>
               <Link
                 href="/request-care"
-                className="inline-block px-8 py-4 bg-secondary text-white rounded-lg hover:bg-primary transition-all duration-300 font-body font-semibold"
+                className="inline-block px-8 py-4 bg-secondary text-white rounded-full hover:bg-primary transition-all duration-300 font-body font-semibold"
               >
                 Request This Service
               </Link>
@@ -109,7 +110,7 @@ export default async function ServiceDetail({ params }: { params: { id: string }
                     src={service.image}
                     alt={service.title}
                     fill
-                    className="object-cover"
+                    className="object-cover object-[50%_25%]"
                   />
                   <div className="absolute inset-0 bg-linear-to-t from-black/30 via-transparent to-transparent"></div>
                 </>
@@ -128,10 +129,10 @@ export default async function ServiceDetail({ params }: { params: { id: string }
 
           <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto mb-12">
             {service.benefits.map((benefit, idx) => (
-              <div key={idx} className="flex items-start gap-4 p-6 rounded-xl border border-secondary/10 bg-secondary/15 hover:shadow-md transition-all duration-300">
+              <div key={idx} className="flex items-start gap-4 p-6 rounded-xl border border-border bg-card shadow-sm hover:shadow-md transition-all duration-300">
                 <div className="shrink-0 mt-1">
                   <div className="w-8 h-8 rounded-full bg-secondary/10 flex items-center justify-center shrink-0">
-                    <span className="text-secondary font-bold text-sm">✓</span>
+                    <Check className="w-4 h-4 text-secondary" strokeWidth={3} aria-hidden />
                   </div>
                 </div>
                 <p className="text-foreground/80 font-body">{benefit}</p>
@@ -237,13 +238,13 @@ export default async function ServiceDetail({ params }: { params: { id: string }
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
               href="/request-care"
-              className="px-8 py-4 bg-secondary text-white rounded-lg hover:bg-primary transition-all duration-300 font-body font-semibold text-center"
+              className="px-8 py-4 bg-secondary text-white rounded-full hover:bg-primary transition-all duration-300 font-body font-semibold text-center"
             >
               Request Support
             </Link>
             <Link
               href="/contact"
-              className="px-8 py-4 border-2 border-secondary text-secondary hover:bg-secondary hover:text-white rounded-lg transition-all duration-300 font-body font-semibold text-center"
+              className="px-8 py-4 border-2 border-secondary text-secondary hover:bg-secondary hover:text-white rounded-full transition-all duration-300 font-body font-semibold text-center"
             >
               Contact Us
             </Link>
@@ -259,9 +260,9 @@ export default async function ServiceDetail({ params }: { params: { id: string }
               {prevService && (
                 <Link
                   href={`/services/${prevService.id}`}
-                  className="group p-8 rounded-2xl border border-secondary/10 hover:border-secondary/30 hover:shadow-lg transition-all duration-300 bg-secondary/15"
+                  className="group p-8 rounded-2xl border border-border hover:border-secondary/30 hover:shadow-lg transition-all duration-300 bg-card"
                 >
-                  <span className="text-secondary font-body text-sm">← Previous Service</span>
+                  <span className="inline-flex items-center gap-1 text-secondary font-body text-sm"><ArrowLeft className="w-4 h-4" aria-hidden /> Previous Service</span>
                   <h3 className="font-serif text-2xl font-bold text-primary group-hover:text-secondary transition-colors mt-2">
                     {prevService.title}
                   </h3>
@@ -270,9 +271,9 @@ export default async function ServiceDetail({ params }: { params: { id: string }
               {nextService && (
                 <Link
                   href={`/services/${nextService.id}`}
-                  className="group p-8 rounded-2xl border border-secondary/10 hover:border-secondary/30 hover:shadow-lg transition-all duration-300 bg-secondary/15 md:ml-auto"
+                  className="group p-8 rounded-2xl border border-border hover:border-secondary/30 hover:shadow-lg transition-all duration-300 bg-card shadow-sm md:ml-auto"
                 >
-                  <span className="text-secondary font-body text-sm">Next Service →</span>
+                  <span className="inline-flex items-center gap-1 text-secondary font-body text-sm">Next Service <ArrowRight className="w-4 h-4" aria-hidden /></span>
                   <h3 className="font-serif text-2xl font-bold text-primary group-hover:text-secondary transition-colors mt-2">
                     {nextService.title}
                   </h3>

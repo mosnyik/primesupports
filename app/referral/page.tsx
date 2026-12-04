@@ -73,7 +73,7 @@ function validate(data: ReferralFormData): FormErrors {
 
 function Section({ number, title, children }: { number: number; title: string; children: React.ReactNode }) {
   return (
-    <div className="rounded-2xl border border-secondary/10 bg-secondary/15 p-6 sm:p-8">
+    <div className="rounded-2xl border border-border bg-card shadow-sm p-6 sm:p-8">
       <h2 className="font-serif text-2xl font-bold text-primary mb-6 pb-3 border-b-2 border-secondary/30 flex items-baseline gap-3">
         <span className="text-secondary">{number}</span>
         {title}
@@ -496,7 +496,7 @@ export default function ReferralPage() {
                 <button
                   type="submit"
                   disabled={loading}
-                  className="w-full sm:w-auto px-8 py-3 bg-secondary text-white rounded-lg hover:bg-primary transition-all duration-300 font-body font-medium shadow-lg hover:shadow-xl disabled:opacity-50 disabled:cursor-not-allowed"
+                  className="w-full sm:w-auto px-8 py-3 bg-secondary text-white rounded-full hover:bg-primary transition-all duration-300 font-body font-medium shadow-lg hover:shadow-xl disabled:opacity-50 disabled:cursor-not-allowed"
                 >
                   {loading ? 'Submitting...' : 'Submit Referral'}
                 </button>

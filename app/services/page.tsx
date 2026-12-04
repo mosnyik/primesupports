@@ -1,3 +1,4 @@
+import { Zap, HeartHandshake, Clock, Gem } from 'lucide-react'
 import type { Metadata } from 'next'
 import { Header } from '@/components/header'
 import { Footer } from '@/components/footer'
@@ -91,7 +92,8 @@ export default function Services() {
           </div>
 
           <div className="grid md:grid-cols-2 gap-8">
-            <div className="rounded-2xl border border-secondary/10 bg-secondary/15  p-8 hover:shadow-lg transition-all duration-300">
+            <div className="rounded-2xl border border-border bg-card shadow-sm p-8 hover:shadow-lg transition-all duration-300">
+              <div className="mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-muted text-primary"><Zap className="w-6 h-6" aria-hidden /></div>
               <h3 className="font-serif text-xl font-semibold text-primary mb-3">
                 Quick Response
               </h3>
@@ -101,7 +103,8 @@ export default function Services() {
               </p>
             </div>
 
-            <div className="rounded-2xl border border-secondary/10 bg-secondary/15  p-8 hover:shadow-lg transition-all duration-300">
+            <div className="rounded-2xl border border-border bg-card shadow-sm p-8 hover:shadow-lg transition-all duration-300">
+              <div className="mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-accent/15 text-[#a4482c]"><HeartHandshake className="w-6 h-6" aria-hidden /></div>
               <h3 className="font-serif text-xl font-semibold text-primary mb-3">
                 Dignity & Respect
               </h3>
@@ -111,8 +114,8 @@ export default function Services() {
               </p>
             </div>
 
-            <div className="rounded-2xl border border-secondary/10 bg-secondary/15  p-8 hover:shadow-lg transition-all duration-300">
-              <div className="text-4xl mb-4">🕐</div>
+            <div className="rounded-2xl border border-border bg-card shadow-sm p-8 hover:shadow-lg transition-all duration-300">
+              <div className="mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-muted text-primary"><Clock className="w-6 h-6" aria-hidden /></div>
               <h3 className="font-serif text-xl font-semibold text-primary mb-3">
                 24/7 Availability
               </h3>
@@ -122,8 +125,8 @@ export default function Services() {
               </p>
             </div>
 
-            <div className="rounded-2xl border border-secondary/10 bg-secondary/15  p-8 hover:shadow-lg transition-all duration-300">
-              <div className="text-4xl mb-4">💎</div>
+            <div className="rounded-2xl border border-border bg-card shadow-sm p-8 hover:shadow-lg transition-all duration-300">
+              <div className="mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-accent/15 text-[#a4482c]"><Gem className="w-6 h-6" aria-hidden /></div>
               <h3 className="font-serif text-xl font-semibold text-primary mb-3">
                 Premium Quality
               </h3>
@@ -150,13 +153,13 @@ export default function Services() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
               href="/request-care"
-              className="px-8 py-3 bg-secondary text-white rounded-lg hover:bg-primary transition-all duration-300 font-body font-medium shadow-lg hover:shadow-xl"
+              className="px-8 py-3 bg-secondary text-white rounded-full hover:bg-primary transition-all duration-300 font-body font-medium shadow-lg hover:shadow-xl"
             >
               Request Care
             </Link>
             <Link
               href="/contact"
-              className="px-8 py-3 border-2 border-secondary text-secondary hover:bg-secondary hover:text-white rounded-lg transition-all duration-300 font-body font-medium"
+              className="px-8 py-3 border-2 border-secondary text-secondary hover:bg-secondary hover:text-white rounded-full transition-all duration-300 font-body font-medium"
             >
               Contact Us
             </Link>

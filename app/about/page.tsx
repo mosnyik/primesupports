@@ -1,3 +1,4 @@
+import { HeartHandshake, Sparkles } from 'lucide-react'
 import type { Metadata } from 'next'
 import { Header } from '@/components/header'
 import { Footer } from '@/components/footer'
@@ -103,7 +104,7 @@ export default function About() {
               <div className="absolute inset-0 bg-linear-to-br from-secondary/20 to-accent/20"></div>
               <div className="absolute inset-0 flex items-center justify-center">
                 <div className="text-center space-y-4">
-                  <div className="text-7xl">🤝</div>
+                  <div className="mx-auto flex h-24 w-24 items-center justify-center rounded-full bg-white/70 text-primary shadow-sm"><HeartHandshake className="w-12 h-12" strokeWidth={1.5} aria-hidden /></div>
                   <p className="font-serif text-primary font-semibold">
                     Care Built on Trust
                   </p>
@@ -118,7 +119,7 @@ export default function About() {
               <div className="absolute inset-0 bg-linear-to-br from-accent/20 to-secondary/20"></div>
               <div className="absolute inset-0 flex items-center justify-center">
                 <div className="text-center space-y-4">
-                  <div className="text-7xl">🌟</div>
+                  <div className="mx-auto flex h-24 w-24 items-center justify-center rounded-full bg-white/70 text-[#a4482c] shadow-sm"><Sparkles className="w-12 h-12" strokeWidth={1.5} aria-hidden /></div>
                   <p className="font-serif text-primary font-semibold">
                     Excellence in Every Interaction
                   </p>
@@ -163,7 +164,7 @@ export default function About() {
             {values.map((value, idx) => (
               <div
                 key={idx}
-                className="rounded-2xl border border-secondary/10 bg-secondary/15 p-8 hover:shadow-lg transition-all duration-300"
+                className="rounded-2xl border border-border bg-card shadow-sm p-8 hover:shadow-lg transition-all duration-300"
               >
                 <h3 className="font-serif text-2xl font-semibold text-primary mb-3">
                   {value.title}
@@ -226,7 +227,7 @@ export default function About() {
 
           <Link
             href="/request-care"
-            className="inline-block px-8 py-3 bg-secondary text-white rounded-lg hover:bg-primary transition-all duration-300 font-body font-medium shadow-lg hover:shadow-xl"
+            className="inline-block px-8 py-3 bg-secondary text-white rounded-full hover:bg-primary transition-all duration-300 font-body font-medium shadow-lg hover:shadow-xl"
           >
             Request Care Today
           </Link>

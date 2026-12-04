@@ -7,7 +7,7 @@ import { Footer } from '@/components/footer'
 import { FormInput } from '@/components/form-input'
 import { servicesData } from '@/lib/services-data'
 import Link from 'next/link'
-import { CheckCircle, AlertCircle } from 'lucide-react'
+import { CheckCircle, AlertCircle, Phone, Mail, Clock } from 'lucide-react'
 
 // Note: Metadata exports don't work in client components, but we'll keep the structure for reference
 const metadata = {
@@ -335,7 +335,7 @@ export default function RequestCare() {
           ) : (
             <form onSubmit={handleSubmit} className="space-y-8">
               {/* Contact Information */}
-              <div className="rounded-2xl border border-secondary/10  bg-secondary/15 p-8">
+              <div className="rounded-2xl border border-border  bg-card shadow-sm p-8">
                 <h2 className="font-serif text-2xl font-bold text-primary mb-6">
                   Your Information
                 </h2>
@@ -390,7 +390,7 @@ export default function RequestCare() {
               </div>
 
               {/* Care Details */}
-              <div className="rounded-2xl border border-secondary/10  bg-secondary/15 p-8">
+              <div className="rounded-2xl border border-border  bg-card shadow-sm p-8">
                 <h2 className="font-serif text-2xl font-bold text-primary mb-6">
                   Care Details
                 </h2>
@@ -445,7 +445,7 @@ export default function RequestCare() {
               </div>
 
               {/* Additional Information */}
-              <div className="rounded-2xl border border-secondary/10  bg-secondary/15 p-8">
+              <div className="rounded-2xl border border-border  bg-card shadow-sm p-8">
                 <h2 className="font-serif text-2xl font-bold text-primary mb-6">
                   Additional Information
                 </h2>
@@ -477,7 +477,7 @@ export default function RequestCare() {
                 <button
                   type="submit"
                   disabled={loading}
-                  className="w-full sm:w-auto px-8 py-3 bg-secondary text-white rounded-lg hover:bg-primary transition-all duration-300 font-body font-medium shadow-lg hover:shadow-xl disabled:opacity-50 disabled:cursor-not-allowed"
+                  className="w-full sm:w-auto px-8 py-3 bg-secondary text-white rounded-full hover:bg-primary transition-all duration-300 font-body font-medium shadow-lg hover:shadow-xl disabled:opacity-50 disabled:cursor-not-allowed"
                 >
                   {loading ? "Submitting..." : "Submit Request"}
                 </button>
@@ -489,7 +489,7 @@ export default function RequestCare() {
           <div className="mt-12 p-8 rounded-2xl bg-primary/2 border border-secondary/10">
             <div className="grid md:grid-cols-3 gap-8">
               <div>
-                <div className="text-3xl mb-3">📞</div>
+                <div className="mb-3 flex h-14 w-14 items-center justify-center rounded-full bg-muted text-primary"><Phone className="w-6 h-6" aria-hidden /></div>
                 <h4 className="font-serif font-semibold text-primary mb-2">
                   Call Us
                 </h4>
@@ -503,7 +503,7 @@ export default function RequestCare() {
                 </p>
               </div>
               <div>
-                <div className="text-3xl mb-3">📧</div>
+                <div className="mb-3 flex h-14 w-14 items-center justify-center rounded-full bg-accent/15 text-[#a4482c]"><Mail className="w-6 h-6" aria-hidden /></div>
                 <h4 className="font-serif font-semibold text-primary mb-2">
                   Email Us
                 </h4>
@@ -517,7 +517,7 @@ export default function RequestCare() {
                 </p>
               </div>
               <div>
-                <div className="text-3xl mb-3">🕐</div>
+                <div className="mb-3 flex h-14 w-14 items-center justify-center rounded-full bg-muted text-primary"><Clock className="w-6 h-6" aria-hidden /></div>
                 <h4 className="font-serif font-semibold text-primary mb-2">
                   Available 24/7
                 </h4>
